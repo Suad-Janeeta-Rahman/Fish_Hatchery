@@ -1,6 +1,7 @@
 package com.example.fish_hatchery.suad_2521067.user.managingDirector;
 
 import javafx.scene.control.*;
+import javafx.scene.control.cell.PropertyValueFactory;
 
 import java.time.LocalDate;
 
@@ -13,7 +14,7 @@ public class StaffAssignmentviewController
     @javafx.fxml.FXML
     private TextField nameTextField;
     @javafx.fxml.FXML
-    private ComboBox<StaffAssignment> roleComboBox;
+    private ComboBox<String> roleComboBox;
     @javafx.fxml.FXML
     private DatePicker datePicker;
     @javafx.fxml.FXML
@@ -37,6 +38,12 @@ public class StaffAssignmentviewController
 
     @javafx.fxml.FXML
     public void initialize() {
+        dateCol.setCellValueFactory(new PropertyValueFactory<>("date"));
+        nameCol.setCellValueFactory(new PropertyValueFactory<>("name"));
+        roleCol.setCellValueFactory(new PropertyValueFactory<>("role"));
+        salaryCol.setCellValueFactory(new PropertyValueFactory<>("salary"));
+
+        roleComboBox.getItems().addAll(" Hatchery Manager", "Finance Manager", "Commercial Sales Manager");
     }
 
     @javafx.fxml.FXML

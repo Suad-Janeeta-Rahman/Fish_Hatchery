@@ -1,19 +1,20 @@
 package com.example.fish_hatchery.suad_2521067.user.managingDirector;
 
 import javafx.scene.control.*;
+import javafx.scene.control.cell.PropertyValueFactory;
 
 public class ProductionTargetviewController
 {
     @javafx.fxml.FXML
     private Label speciesNameLabel;
     @javafx.fxml.FXML
-    private ComboBox<ProductionTarget> monthCommboBox;
+    private ComboBox<String> monthCommboBox;
     @javafx.fxml.FXML
     private TableColumn<ProductionTarget, String> speciesNameCol;
     @javafx.fxml.FXML
     private Label productionTargetLabel;
     @javafx.fxml.FXML
-    private ComboBox<ProductionTarget> speciesNameComboBox;
+    private ComboBox<String> speciesNameComboBox;
     @javafx.fxml.FXML
     private TableView<ProductionTarget> tableView;
     @javafx.fxml.FXML
@@ -35,6 +36,14 @@ public class ProductionTargetviewController
 
     @javafx.fxml.FXML
     public void initialize() {
+
+        monthCol.setCellValueFactory(new PropertyValueFactory<>("month"));
+        quantityCol.setCellValueFactory(new PropertyValueFactory<>("quantity"));
+        revenueCol.setCellValueFactory(new PropertyValueFactory<>("revenue"));
+        speciesNameCol.setCellValueFactory(new PropertyValueFactory<>("speciesName"));
+
+        monthCommboBox.getItems().addAll("January", "February", "March");
+        speciesNameComboBox.getItems().addAll("Rui", "Hilsha", "Carp");
     }
 
     @javafx.fxml.FXML

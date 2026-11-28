@@ -1,6 +1,7 @@
 package com.example.fish_hatchery.suad_2521067.user.managingDirector;
 
 import javafx.scene.control.*;
+import javafx.scene.control.cell.PropertyValueFactory;
 
 import java.time.LocalDate;
 
@@ -11,7 +12,7 @@ public class ExpenseApprovalviewController
     @javafx.fxml.FXML
     private Label amountBdtLabel;
     @javafx.fxml.FXML
-    private ComboBox<ExpenseApproval> expenseCategoryComboBox;
+    private ComboBox<String> expenseCategoryComboBox;
     @javafx.fxml.FXML
     private TableColumn<ExpenseApproval, LocalDate> requestDateCol;
     @javafx.fxml.FXML
@@ -35,6 +36,12 @@ public class ExpenseApprovalviewController
 
     @javafx.fxml.FXML
     public void initialize() {
+        amountBdtCol.setCellValueFactory(new PropertyValueFactory<>("expenseCategory"));
+        expenseCategoryCol.setCellValueFactory(new PropertyValueFactory<>("amountBdt"));
+        isApprovedCol.setCellValueFactory(new PropertyValueFactory<>("isApproved"));
+        requestDateCol.setCellValueFactory(new PropertyValueFactory<>("requestDate"));
+
+        expenseCategoryComboBox.getItems().addAll("Fish Feed", "Pond Equipment", "Medicine & Chemicals");
     }
 
     @javafx.fxml.FXML

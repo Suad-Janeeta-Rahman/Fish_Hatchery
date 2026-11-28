@@ -1,6 +1,7 @@
 package com.example.fish_hatchery.suad_2521067.user.managingDirector;
 
 import javafx.scene.control.*;
+import javafx.scene.control.cell.PropertyValueFactory;
 
 import java.time.LocalDate;
 
@@ -13,7 +14,7 @@ public class FishPricingviewController
     @javafx.fxml.FXML
     private DatePicker datePicker;
     @javafx.fxml.FXML
-    private ComboBox<FishPricing> speciesNameComboBox;
+    private ComboBox<String> speciesNameComboBox;
     @javafx.fxml.FXML
     private TableView<FishPricing> tableView;
     @javafx.fxml.FXML
@@ -37,6 +38,12 @@ public class FishPricingviewController
 
     @javafx.fxml.FXML
     public void initialize() {
+        dateCol.setCellValueFactory(new PropertyValueFactory<>("date"));
+        discountCol.setCellValueFactory(new PropertyValueFactory<>("discount"));
+        priceCol.setCellValueFactory(new PropertyValueFactory<>("price"));
+        speciesNameCol.setCellValueFactory(new PropertyValueFactory<>("speciesName"));
+
+        speciesNameComboBox.getItems().addAll("Rui", "Hilsha", "Carp");
     }
 
     @javafx.fxml.FXML
