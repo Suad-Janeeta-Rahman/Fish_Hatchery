@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="427.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.sayma_2531636.user.commercial_sales_manager.OrderStatusTrackingController">
+   <children>
+      <Label fx:id="orderStatusTrackingLabel" layoutX="138.0" layoutY="14.0" text="ORDER STATUS TRACKING">
+         <font>
+            <Font name="Arial Bold" size="24.0" />
+         </font>
+      </Label>
+      <Button layoutX="21.0" layoutY="55.0" mnemonicParsing="false" onAction="#trackOrdersButtonOA" text="Track Orders" />
+      <TableView fx:id="tableViewId" layoutX="21.0" layoutY="100.0" prefHeight="142.0" prefWidth="566.0">
+        <columns>
+          <TableColumn fx:id="orderIdTableColumn" prefWidth="120.800048828125" text="Order ID" />
+          <TableColumn fx:id="customerTableColumn" prefWidth="83.199951171875" text="Customer" />
+            <TableColumn fx:id="productTableColumn" prefWidth="88.79998779296875" text="Product" />
+            <TableColumn fx:id="quantityTableColumn" prefWidth="115.99993896484375" text="Quantity" />
+            <TableColumn fx:id="currentStatusTableColumn" prefWidth="158.39996337890625" text="Current Status" />
+        </columns>
+      </TableView>
+      <Text layoutX="21.0" layoutY="269.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Order ID :" />
+      <ComboBox fx:id="orderIdComboBox" layoutX="79.0" layoutY="252.0" prefWidth="150.0" promptText="Select order id" />
+      <Text layoutX="21.0" layoutY="299.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Current Status :" />
+      <TextField fx:id="currentStatusTextField" layoutX="112.0" layoutY="282.0" prefHeight="26.0" prefWidth="142.0" />
+      <Text layoutX="21.0" layoutY="332.0" strokeType="OUTSIDE" strokeWidth="0.0" text="New Status :" />
+      <ComboBox fx:id="newStatusComboBox" layoutX="94.0" layoutY="315.0" prefHeight="26.0" prefWidth="135.0" promptText="New status" />
+      <Button layoutX="350.0" layoutY="323.0" mnemonicParsing="false" onAction="#updateStatusButtonOA" text="Update Status" />
+      <Button layoutX="461.0" layoutY="323.0" mnemonicParsing="false" onAction="#clearButtonOA" text="Clear" />
+      <Label fx:id="messageLabel" layoutX="350.0" layoutY="368.0" text="Message" />
+   </children>
+</AnchorPane>
