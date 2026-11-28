@@ -7,19 +7,19 @@ public class ProductionTargetviewController
     @javafx.fxml.FXML
     private Label speciesNameLabel;
     @javafx.fxml.FXML
-    private ComboBox monthCommboBox;
+    private ComboBox<ProductionTarget> monthCommboBox;
     @javafx.fxml.FXML
-    private TableColumn speciesNameCol;
+    private TableColumn<ProductionTarget, String> speciesNameCol;
     @javafx.fxml.FXML
     private Label productionTargetLabel;
     @javafx.fxml.FXML
-    private ComboBox speciesNameComboBox;
+    private ComboBox<ProductionTarget> speciesNameComboBox;
     @javafx.fxml.FXML
-    private TableView tableView;
+    private TableView<ProductionTarget> tableView;
     @javafx.fxml.FXML
     private TextField revenueTextField;
     @javafx.fxml.FXML
-    private TableColumn revenueCol;
+    private TableColumn<ProductionTarget, Float> revenueCol;
     @javafx.fxml.FXML
     private Label monthLabel;
     @javafx.fxml.FXML
@@ -27,9 +27,9 @@ public class ProductionTargetviewController
     @javafx.fxml.FXML
     private Label revenueLabel;
     @javafx.fxml.FXML
-    private TableColumn quantityCol;
+    private TableColumn<ProductionTarget, Integer> quantityCol;
     @javafx.fxml.FXML
-    private TableColumn monthCol;
+    private TableColumn<ProductionTarget, String> monthCol;
     @javafx.fxml.FXML
     private TextField quantityTextField;
 

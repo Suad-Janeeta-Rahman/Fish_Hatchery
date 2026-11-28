@@ -5,13 +5,13 @@ import javafx.scene.control.*;
 public class ProfitReportviewController
 {
     @javafx.fxml.FXML
-    private TableView tableView;
+    private TableView<ProfitReport> tableView;
     @javafx.fxml.FXML
-    private TableColumn profitCol;
+    private TableColumn<ProfitReport, String> profitCol;
     @javafx.fxml.FXML
     private TextField revenueTextField;
     @javafx.fxml.FXML
-    private TableColumn revenueCol;
+    private TableColumn<ProfitReport, Float> revenueCol;
     @javafx.fxml.FXML
     private Label monthLabel;
     @javafx.fxml.FXML
@@ -21,15 +21,15 @@ public class ProfitReportviewController
     @javafx.fxml.FXML
     private Label expenseLabel;
     @javafx.fxml.FXML
-    private TableColumn expenseCol;
+    private TableColumn<ProfitReport, Float> expenseCol;
     @javafx.fxml.FXML
     private Label revenueLabel;
     @javafx.fxml.FXML
-    private ComboBox monthComboBox;
+    private ComboBox<ProfitReport> monthComboBox;
     @javafx.fxml.FXML
     private Label profitReportLabel;
     @javafx.fxml.FXML
-    private TableColumn monthCol;
+    private TableColumn<ProfitReport, String> monthCol;
 
     @javafx.fxml.FXML
     public void initialize() {

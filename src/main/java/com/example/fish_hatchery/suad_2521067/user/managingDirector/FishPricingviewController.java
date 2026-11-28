@@ -2,32 +2,34 @@ package com.example.fish_hatchery.suad_2521067.user.managingDirector;
 
 import javafx.scene.control.*;
 
+import java.time.LocalDate;
+
 public class FishPricingviewController
 {
     @javafx.fxml.FXML
     private Label speciesNameLabel;
     @javafx.fxml.FXML
-    private TableColumn speciesNameCol;
+    private TableColumn<FishPricing, String> speciesNameCol;
     @javafx.fxml.FXML
     private DatePicker datePicker;
     @javafx.fxml.FXML
-    private ComboBox speciesNameComboBox;
+    private ComboBox<FishPricing> speciesNameComboBox;
     @javafx.fxml.FXML
-    private TableView tableView;
+    private TableView<FishPricing> tableView;
     @javafx.fxml.FXML
     private TextField pricetextField;
     @javafx.fxml.FXML
-    private TableColumn priceCol;
+    private TableColumn<FishPricing, Float> priceCol;
     @javafx.fxml.FXML
     private Label dateLabel;
     @javafx.fxml.FXML
     private Label discountLabel;
     @javafx.fxml.FXML
-    private TableColumn dateCol;
+    private TableColumn<FishPricing, LocalDate> dateCol;
     @javafx.fxml.FXML
     private TextField discountTexField;
     @javafx.fxml.FXML
-    private TableColumn discountCol;
+    private TableColumn<FishPricing, Float> discountCol;
     @javafx.fxml.FXML
     private Label fishPriicingLabel;
     @javafx.fxml.FXML

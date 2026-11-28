@@ -2,6 +2,8 @@ package com.example.fish_hatchery.suad_2521067.user.managingDirector;
 
 import javafx.scene.control.*;
 
+import java.time.LocalDate;
+
 public class ExpenseApprovalviewController
 {
     @javafx.fxml.FXML
@@ -9,13 +11,13 @@ public class ExpenseApprovalviewController
     @javafx.fxml.FXML
     private Label amountBdtLabel;
     @javafx.fxml.FXML
-    private ComboBox expenseCategoryComboBox;
+    private ComboBox<ExpenseApproval> expenseCategoryComboBox;
     @javafx.fxml.FXML
-    private TableColumn requestDateCol;
+    private TableColumn<ExpenseApproval, LocalDate> requestDateCol;
     @javafx.fxml.FXML
-    private TableView tableView;
+    private TableView<ExpenseApproval> tableView;
     @javafx.fxml.FXML
-    private TableColumn expenseCategoryCol;
+    private TableColumn<ExpenseApproval, String> expenseCategoryCol;
     @javafx.fxml.FXML
     private CheckBox isApprovedCheckBox;
     @javafx.fxml.FXML
@@ -27,9 +29,9 @@ public class ExpenseApprovalviewController
     @javafx.fxml.FXML
     private TextField amountBdtTextField;
     @javafx.fxml.FXML
-    private TableColumn isApprovedCol;
+    private TableColumn<ExpenseApproval, Boolean> isApprovedCol;
     @javafx.fxml.FXML
-    private TableColumn amountBdtCol;
+    private TableColumn<ExpenseApproval, Float> amountBdtCol;
 
     @javafx.fxml.FXML
     public void initialize() {

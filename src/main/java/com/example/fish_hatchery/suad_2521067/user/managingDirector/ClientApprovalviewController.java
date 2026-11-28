@@ -5,31 +5,31 @@ import javafx.scene.control.*;
 public class ClientApprovalviewController
 {
     @javafx.fxml.FXML
-    private TableColumn phoneCol;
+    private TableColumn<ClientApproval, String> phoneCol;
     @javafx.fxml.FXML
     private TextField phoneTextField;
     @javafx.fxml.FXML
-    private TableColumn approvedCol;
+    private TableColumn<ClientApproval,String> approvedCol;
     @javafx.fxml.FXML
     private CheckBox approvedCheckBox;
     @javafx.fxml.FXML
-    private TableColumn districtCol;
+    private TableColumn<ClientApproval, String> districtCol;
     @javafx.fxml.FXML
     private TextField nameTextField;
     @javafx.fxml.FXML
     private Label clientApprovedLabel;
     @javafx.fxml.FXML
-    private TableView tableView;
+    private TableView<ClientApproval> tableView;
     @javafx.fxml.FXML
     private Label phoneLabel;
     @javafx.fxml.FXML
-    private TableColumn nameCol;
+    private TableColumn<ClientApproval, String> nameCol;
     @javafx.fxml.FXML
     private Label districtLabel;
     @javafx.fxml.FXML
-    private ComboBox districtTextField;
-    @javafx.fxml.FXML
     private Label nameLabel;
+    @javafx.fxml.FXML
+    private ComboBox<ClientApproval> districtComboBox;
 
     @javafx.fxml.FXML
     public void initialize() {
