@@ -2,14 +2,16 @@ package com.example.fish_hatchery.suad_2521067.user.client;
 
 import javafx.scene.control.*;
 
+import java.time.LocalDate;
+
 public class OrderModificationviewController
 {
     @javafx.fxml.FXML
-    private TableColumn speciesNameCol;
+    private TableColumn<OrderModification, String> speciesNameCol;
     @javafx.fxml.FXML
-    private TableColumn reasonCol;
+    private TableColumn<OrderModification, String> reasonCol;
     @javafx.fxml.FXML
-    private TableColumn modivficationIdCol;
+    private TableColumn<OrderModification, String> modivficationIdCol;
     @javafx.fxml.FXML
     private Label newDeliveryDateLabel;
     @javafx.fxml.FXML
@@ -19,9 +21,9 @@ public class OrderModificationviewController
     @javafx.fxml.FXML
     private Label buyerIdLabel;
     @javafx.fxml.FXML
-    private ComboBox orderIdComboBox;
+    private ComboBox<OrderModification> orderIdComboBox;
     @javafx.fxml.FXML
-    private TableColumn modificationTypeCol;
+    private TableColumn<OrderModification, String> modificationTypeCol;
     @javafx.fxml.FXML
     private Label modivficationTypeLabel;
     @javafx.fxml.FXML
@@ -33,21 +35,21 @@ public class OrderModificationviewController
     @javafx.fxml.FXML
     private Label orderIdLabel;
     @javafx.fxml.FXML
-    private TableColumn newDeliveryDate;
+    private TableColumn<OrderModification, LocalDate> newDeliveryDate;
     @javafx.fxml.FXML
     private Label speciesNameLabel;
     @javafx.fxml.FXML
     private TextField buyerIdTextField;
     @javafx.fxml.FXML
-    private TableColumn approvalDateCol;
+    private TableColumn<OrderModification, LocalDate> approvalDateCol;
     @javafx.fxml.FXML
-    private TableView tableView;
+    private TableView<OrderModification> tableView;
     @javafx.fxml.FXML
     private TextField speciesNameTextField;
     @javafx.fxml.FXML
-    private TableColumn orderIdCol;
+    private TableColumn<OrderModification, String> orderIdCol;
     @javafx.fxml.FXML
-    private ComboBox modivficationTypeComboBox;
+    private ComboBox<OrderModification> modivficationTypeComboBox;
     @javafx.fxml.FXML
     private TextField newQuantityTextField;
     @javafx.fxml.FXML
@@ -55,7 +57,7 @@ public class OrderModificationviewController
     @javafx.fxml.FXML
     private Label modivficationIdLabel;
     @javafx.fxml.FXML
-    private TableColumn newQuantityCol;
+    private TableColumn<OrderModification, Integer> newQuantityCol;
     @javafx.fxml.FXML
     private TextField modivficationIdTextField;
     @javafx.fxml.FXML
