@@ -2,14 +2,16 @@ package com.example.fish_hatchery.suad_2521067.user.client;
 
 import javafx.scene.control.*;
 
+import java.time.LocalDate;
+
 public class TrackShipmentviewController
 {
     @javafx.fxml.FXML
     private DatePicker arrivalDatePicker;
     @javafx.fxml.FXML
-    private TableColumn speciesNameCol;
+    private TableColumn<TrackShipment, String> speciesNameCol;
     @javafx.fxml.FXML
-    private TableColumn currentLocationCol;
+    private TableColumn<TrackShipment, String> currentLocationCol;
     @javafx.fxml.FXML
     private Label shipmentIdLabel;
     @javafx.fxml.FXML
@@ -17,9 +19,9 @@ public class TrackShipmentviewController
     @javafx.fxml.FXML
     private TextField currentLocationTextField;
     @javafx.fxml.FXML
-    private ComboBox orderIdComboBox;
+    private ComboBox<TrackShipment> orderIdComboBox;
     @javafx.fxml.FXML
-    private TableColumn buyerIdCol;
+    private TableColumn<TrackShipment,String> buyerIdCol;
     @javafx.fxml.FXML
     private Label orderIdLabel;
     @javafx.fxml.FXML
@@ -35,25 +37,25 @@ public class TrackShipmentviewController
     @javafx.fxml.FXML
     private TextField shipmentIdTextField;
     @javafx.fxml.FXML
-    private TableColumn arrivalDateCol;
+    private TableColumn<TrackShipment, LocalDate> arrivalDateCol;
     @javafx.fxml.FXML
-    private TableView tableView;
+    private TableView<TrackShipment> tableView;
     @javafx.fxml.FXML
-    private TableColumn shipmentIdCol;
+    private TableColumn<TrackShipment, String> shipmentIdCol;
     @javafx.fxml.FXML
     private Label vehicleNumberLabel;
     @javafx.fxml.FXML
-    private TableColumn orderIdCol;
+    private TableColumn<TrackShipment, String> orderIdCol;
     @javafx.fxml.FXML
     private Label trackShipmentLabel;
     @javafx.fxml.FXML
     private TextField drivePathTextField;
     @javafx.fxml.FXML
-    private TableColumn drivePathCol;
+    private TableColumn<TrackShipment, String> drivePathCol;
     @javafx.fxml.FXML
     private Label drivePathLabel;
     @javafx.fxml.FXML
-    private TableColumn vehicleNumberCol;
+    private TableColumn<TrackShipment, String> vehicleNumberCol;
 
     @javafx.fxml.FXML
     public void initialize() {

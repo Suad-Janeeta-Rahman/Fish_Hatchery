@@ -2,20 +2,22 @@ package com.example.fish_hatchery.suad_2521067.user.managingDirector;
 
 import javafx.scene.control.*;
 
+import java.time.LocalDate;
+
 public class StaffAssignmentviewController
 {
     @javafx.fxml.FXML
-    private TableColumn salaryCol;
+    private TableColumn<StaffAssignment, Float> salaryCol;
     @javafx.fxml.FXML
     private Label saleryLabel;
     @javafx.fxml.FXML
     private TextField nameTextField;
     @javafx.fxml.FXML
-    private ComboBox roleComboBox;
+    private ComboBox<StaffAssignment> roleComboBox;
     @javafx.fxml.FXML
     private DatePicker datePicker;
     @javafx.fxml.FXML
-    private TableView tableView;
+    private TableView<StaffAssignment> tableView;
     @javafx.fxml.FXML
     private Label roleLabel;
     @javafx.fxml.FXML
@@ -25,11 +27,11 @@ public class StaffAssignmentviewController
     @javafx.fxml.FXML
     private Label staffAssignmentLabel;
     @javafx.fxml.FXML
-    private TableColumn dateCol;
+    private TableColumn<StaffAssignment, LocalDate> dateCol;
     @javafx.fxml.FXML
-    private TableColumn nameCol;
+    private TableColumn<StaffAssignment, String > nameCol;
     @javafx.fxml.FXML
-    private TableColumn roleCol;
+    private TableColumn<StaffAssignment, String > roleCol;
     @javafx.fxml.FXML
     private Label nameLabel;
 

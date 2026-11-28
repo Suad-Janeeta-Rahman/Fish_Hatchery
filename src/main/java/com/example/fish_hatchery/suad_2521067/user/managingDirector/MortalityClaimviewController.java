@@ -5,29 +5,29 @@ import javafx.scene.control.*;
 public class MortalityClaimviewController
 {
     @javafx.fxml.FXML
-    private TableView tableView;
+    private TableView<MortalityClaim> tableView;
     @javafx.fxml.FXML
     private TextField deadCountTextField;
     @javafx.fxml.FXML
-    private TableColumn isApproveCol;
+    private TableColumn<MortalityClaim, Boolean> isApproveCol;
     @javafx.fxml.FXML
     private Label deadCountLabel;
     @javafx.fxml.FXML
-    private ComboBox orderIdComboBox;
+    private ComboBox<MortalityClaim> orderIdComboBox;
     @javafx.fxml.FXML
-    private ComboBox actionCombooBox;
+    private ComboBox<MortalityClaim> actionCombooBox;
     @javafx.fxml.FXML
     private Label actionLabel;
     @javafx.fxml.FXML
-    private TableColumn orderIdCol;
+    private TableColumn<MortalityClaim, String> orderIdCol;
     @javafx.fxml.FXML
     private CheckBox isApproveCheckBox;
     @javafx.fxml.FXML
-    private TableColumn deaddCountCol;
+    private TableColumn<MortalityClaim, Integer> deaddCountCol;
     @javafx.fxml.FXML
     private Label orderIdLabel;
     @javafx.fxml.FXML
-    private TableColumn actionCol;
+    private TableColumn<MortalityClaim, String> actionCol;
     @javafx.fxml.FXML
     private Label mortalityClaimLabel;
 

@@ -10,7 +10,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="624.0" prefWidth="911.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.suad_2521067.user.managingDirector.ClientApprovalviewController">
    <children>
       <Label fx:id="clientApprovedLabel" layoutX="355.0" layoutY="38.0" text="CLIENT APPROVED">
@@ -25,7 +24,7 @@
       <CheckBox fx:id="approvedCheckBox" layoutX="153.0" layoutY="214.0" mnemonicParsing="false" text="Approved" />
       <TextField fx:id="nameTextField" layoutX="153.0" layoutY="85.0" />
       <TextField fx:id="phoneTextField" layoutX="154.0" layoutY="124.0" />
-      <ComboBox fx:id="districtTextField" layoutX="153.0" layoutY="166.0" prefWidth="150.0" />
+      <ComboBox fx:id="districtComboBox" layoutX="153.0" layoutY="166.0" prefWidth="150.0" />
       <TableView fx:id="tableView" layoutX="36.0" layoutY="271.0" prefHeight="262.0" prefWidth="848.0">
         <columns>
           <TableColumn fx:id="nameCol" prefWidth="273.5999870300293" text="Name" />
