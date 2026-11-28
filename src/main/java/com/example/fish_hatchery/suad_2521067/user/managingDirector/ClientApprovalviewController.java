@@ -1,6 +1,7 @@
 package com.example.fish_hatchery.suad_2521067.user.managingDirector;
 
 import javafx.scene.control.*;
+import javafx.scene.control.cell.PropertyValueFactory;
 
 public class ClientApprovalviewController
 {
@@ -33,6 +34,12 @@ public class ClientApprovalviewController
 
     @javafx.fxml.FXML
     public void initialize() {
+        nameCol.setCellValueFactory(new PropertyValueFactory<>("name"));
+        phoneCol.setCellValueFactory(new PropertyValueFactory<>("phone"));
+        districtCol.setCellValueFactory(new PropertyValueFactory<>("district"));
+        approvedCol.setCellValueFactory(new PropertyValueFactory<>("approved"));
+
+        districtComboBox.getItems().addAll("Dhaka", "Rajshahi", "Khulna",)
     }
 
     @javafx.fxml.FXML

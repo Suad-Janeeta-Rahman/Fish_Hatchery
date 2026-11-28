@@ -1,6 +1,7 @@
 package com.example.fish_hatchery.suad_2521067.user.managingDirector;
 
 import javafx.scene.control.*;
+import javafx.scene.control.cell.PropertyValueFactory;
 
 public class MortalityClaimviewController
 {
@@ -13,9 +14,9 @@ public class MortalityClaimviewController
     @javafx.fxml.FXML
     private Label deadCountLabel;
     @javafx.fxml.FXML
-    private ComboBox<MortalityClaim> orderIdComboBox;
+    private ComboBox<String> orderIdComboBox;
     @javafx.fxml.FXML
-    private ComboBox<MortalityClaim> actionCombooBox;
+    private ComboBox<String> actionCombooBox;
     @javafx.fxml.FXML
     private Label actionLabel;
     @javafx.fxml.FXML
@@ -33,6 +34,13 @@ public class MortalityClaimviewController
 
     @javafx.fxml.FXML
     public void initialize() {
+        actionCol.setCellValueFactory(new PropertyValueFactory<>("action"));
+        deaddCountCol.setCellValueFactory(new PropertyValueFactory<>("deadCount"));
+        isApproveCol.setCellValueFactory(new PropertyValueFactory<>("isApproved"));
+        orderIdCol.setCellValueFactory(new PropertyValueFactory<>("ordeId"));
+
+        actionCombooBox.getItems().addAll("Approve Refund", "Approve Replacement", "Reject Claim");
+        orderIdComboBox.getItems().addAll("ORD-101", "ORD-102", "ORD-3");
     }
 
     @javafx.fxml.FXML

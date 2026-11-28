@@ -2,6 +2,7 @@ package com.example.fish_hatchery.suad_2521067.user.managingDirector;
 
 import com.sun.org.apache.xpath.internal.operations.Or;
 import javafx.scene.control.*;
+import javafx.scene.control.cell.PropertyValueFactory;
 
 public class OrderApprovalviewController
 {
@@ -26,12 +27,18 @@ public class OrderApprovalviewController
     @javafx.fxml.FXML
     private Label buyerIdLabel;
     @javafx.fxml.FXML
-    private ComboBox<OrderApproval> orderIdComboBox;
+    private ComboBox<String> orderIdComboBox;
     @javafx.fxml.FXML
     private TableColumn<OrderApproval, String> orderIdCol;
 
     @javafx.fxml.FXML
     public void initialize() {
+        amountCol.setCellValueFactory(new PropertyValueFactory<>("amount"));
+        approvedCol.setCellValueFactory(new PropertyValueFactory<>("approved"));
+        buyerIdCol.setCellValueFactory(new PropertyValueFactory<>("buyerId"));
+        orderIdCol.setCellValueFactory(new PropertyValueFactory<>("orderId"));
+
+        orderIdComboBox.getItems().addAll("Rui", "hilsha", "Carp");
     }
 
     @javafx.fxml.FXML

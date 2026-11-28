@@ -1,6 +1,7 @@
 package com.example.fish_hatchery.suad_2521067.user.managingDirector;
 
 import javafx.scene.control.*;
+import javafx.scene.control.cell.PropertyValueFactory;
 
 public class ProfitReportviewController
 {
@@ -25,7 +26,7 @@ public class ProfitReportviewController
     @javafx.fxml.FXML
     private Label revenueLabel;
     @javafx.fxml.FXML
-    private ComboBox<ProfitReport> monthComboBox;
+    private ComboBox<String> monthComboBox;
     @javafx.fxml.FXML
     private Label profitReportLabel;
     @javafx.fxml.FXML
@@ -33,6 +34,12 @@ public class ProfitReportviewController
 
     @javafx.fxml.FXML
     public void initialize() {
+        expenseCol.setCellValueFactory(new PropertyValueFactory<>("expense"));
+        monthCol.setCellValueFactory(new PropertyValueFactory<>("month"));
+        profitCol.setCellValueFactory(new PropertyValueFactory<>("profit"));
+        revenueCol.setCellValueFactory(new PropertyValueFactory<>("revenue"));
+
+        monthComboBox.getItems().addAll("January", "February", "March");
     }
 
     @javafx.fxml.FXML
