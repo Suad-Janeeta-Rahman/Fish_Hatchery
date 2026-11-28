@@ -1,9 +1,13 @@
 package com.example.fish_hatchery.suad_2521067.user.managingDirector;
 
+import javafx.event.ActionEvent;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
 
-import java.awt.event.ActionEvent;
+
+import java.io.File;
+import java.io.FileOutputStream;
+import java.io.ObjectOutputStream;
 
 public class ClientApprovalviewController
 {
@@ -46,6 +50,24 @@ public class ClientApprovalviewController
 
     @javafx.fxml.FXML
     public void addMouseClick(ActionEvent actionEvent) {
+        ClientApproval c=new ClientApproval(
+                nameTextField.getText(),
+                phoneTextField.getText(),
+                districtComboBox.getValue(),
+                approvedCheckBox.isSelected()
+        );
+        try {
+            File ClientApprovalFile= new File ("ClientApproval.bin");
+            FileOutputStream fis=new FileOutputStream(ClientApprovalFile);
+            ObjectOutputStream oos= new ObjectOutputStream(fis);
+            oos.writeObject(c);
+            oos.close();
+        }
+        catch (Exception e) {
+            e.printStackTrace();
+        }
+
+
     }
 
     @javafx.fxml.FXML

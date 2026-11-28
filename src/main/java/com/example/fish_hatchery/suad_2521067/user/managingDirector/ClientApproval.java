@@ -2,10 +2,12 @@ package com.example.fish_hatchery.suad_2521067.user.managingDirector;
 
 import com.sun.org.apache.xpath.internal.objects.XString;
 
-public class ClientApproval {
-    private String name;
-    private String phone;
-    private String district;
+import java.io.Serializable;
+
+public class ClientApproval implements Serializable {
+    private final String name;
+    private final String phone;
+    private final String district;
     private boolean approved;
 
     public ClientApproval(String name, String phone, String district, boolean approved) {
@@ -31,17 +33,11 @@ public class ClientApproval {
         return approved;
     }
 
-    public void setPhone(String phone) {
-        this.phone = phone;
-    }
 
     public void setApproved(boolean approved) {
         this.approved = approved;
     }
 
-    public void setDistrict(String district) {
-        this.district = district;
-    }
 
     @Override
     public String toString() {
