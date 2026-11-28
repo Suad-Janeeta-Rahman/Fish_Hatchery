@@ -1,6 +1,7 @@
 package com.example.fish_hatchery.suad_2521067.user.client;
 
 import javafx.scene.control.*;
+import javafx.scene.control.cell.PropertyValueFactory;
 
 import java.time.LocalDate;
 
@@ -21,13 +22,13 @@ public class OrderModificationviewController
     @javafx.fxml.FXML
     private Label buyerIdLabel;
     @javafx.fxml.FXML
-    private ComboBox<OrderModification> orderIdComboBox;
+    private ComboBox<String> orderIdComboBox;
     @javafx.fxml.FXML
     private TableColumn<OrderModification, String> modificationTypeCol;
     @javafx.fxml.FXML
     private Label modivficationTypeLabel;
     @javafx.fxml.FXML
-    private TableColumn buyerIdCol;
+    private TableColumn<OrderModification, String> buyerIdCol;
     @javafx.fxml.FXML
     private Label newQuantityLabel;
     @javafx.fxml.FXML
@@ -49,7 +50,7 @@ public class OrderModificationviewController
     @javafx.fxml.FXML
     private TableColumn<OrderModification, String> orderIdCol;
     @javafx.fxml.FXML
-    private ComboBox<OrderModification> modivficationTypeComboBox;
+    private ComboBox<String> modivficationTypeComboBox;
     @javafx.fxml.FXML
     private TextField newQuantityTextField;
     @javafx.fxml.FXML
@@ -65,6 +66,17 @@ public class OrderModificationviewController
 
     @javafx.fxml.FXML
     public void initialize() {
+        approvalDateCol.setCellValueFactory(new PropertyValueFactory<>("approvalDate"));
+        buyerIdCol.setCellValueFactory(new PropertyValueFactory<>("buyerId"));
+        modificationTypeCol.setCellValueFactory(new PropertyValueFactory<>("modificationType"));
+        modivficationIdCol.setCellValueFactory(new PropertyValueFactory<>("modificationId"));
+        newQuantityCol.setCellValueFactory(new PropertyValueFactory<>("newQuantity"));
+        orderIdCol.setCellValueFactory(new PropertyValueFactory<>("orderId"));
+        reasonCol.setCellValueFactory(new PropertyValueFactory<>("reason"));
+        speciesNameCol.setCellValueFactory(new PropertyValueFactory<>("speciesName"));
+
+        modivficationTypeComboBox.getItems().addAll("Increase Quantity", "Decrease Quantity", "Cancel Order");
+        orderIdComboBox.getItems().addAll("ORD-1", "ORD-2", "ORD-3");
     }
 
     @javafx.fxml.FXML

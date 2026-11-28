@@ -7,11 +7,11 @@ public class Rating {
     private String orderId;
     private String buyerId;
     private String speciesName;
-    private int starRating;
+    private String starRating;
     private String survivalQuality;
     private LocalDate ratingDate;
 
-    public Rating(String ratingId, String orderId, String buyerId, String speciesName, int starRating, String survivalQuality, LocalDate ratingDate) {
+    public Rating(String ratingId, String orderId, String buyerId, String speciesName, String starRating, String survivalQuality, LocalDate ratingDate) {
         this.ratingId = ratingId;
         this.orderId = orderId;
         this.buyerId = buyerId;
@@ -37,7 +37,7 @@ public class Rating {
         return speciesName;
     }
 
-    public int getStarRating() {
+    public String  getStarRating() {
         return starRating;
     }
 
@@ -49,7 +49,7 @@ public class Rating {
         return ratingDate;
     }
 
-    public void setStarRating(int starRating) {
+    public void setStarRating(String starRating) {
         this.starRating = starRating;
     }
 

@@ -1,6 +1,7 @@
 package com.example.fish_hatchery.suad_2521067.user.client;
 
 import javafx.scene.control.*;
+import javafx.scene.control.cell.PropertyValueFactory;
 
 import java.time.LocalDate;
 
@@ -19,7 +20,7 @@ public class TrackShipmentviewController
     @javafx.fxml.FXML
     private TextField currentLocationTextField;
     @javafx.fxml.FXML
-    private ComboBox<TrackShipment> orderIdComboBox;
+    private ComboBox<String> orderIdComboBox;
     @javafx.fxml.FXML
     private TableColumn<TrackShipment,String> buyerIdCol;
     @javafx.fxml.FXML
@@ -59,6 +60,16 @@ public class TrackShipmentviewController
 
     @javafx.fxml.FXML
     public void initialize() {
+        arrivalDateCol.setCellValueFactory(new PropertyValueFactory<>("arrivalDate"));
+        buyerIdCol.setCellValueFactory(new PropertyValueFactory<>("buyerId"));
+        currentLocationCol.setCellValueFactory(new PropertyValueFactory<>("currentLocation"));
+        drivePathCol.setCellValueFactory(new PropertyValueFactory<>("drivePath"));
+        orderIdCol.setCellValueFactory(new PropertyValueFactory<>("orderId"));
+        shipmentIdCol.setCellValueFactory(new PropertyValueFactory<>("shipmentId"));
+        speciesNameCol.setCellValueFactory(new PropertyValueFactory<>("speciesName"));
+        vehicleNumberCol.setCellValueFactory(new PropertyValueFactory<>("vehicleNumber"));
+
+        orderIdComboBox.getItems().addAll("ORD-101", "ORD-102", "ORD-103");
     }
 
     @javafx.fxml.FXML

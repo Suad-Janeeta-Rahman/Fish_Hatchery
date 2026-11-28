@@ -1,6 +1,7 @@
 package com.example.fish_hatchery.suad_2521067.user.client;
 
 import javafx.scene.control.*;
+import javafx.scene.control.cell.PropertyValueFactory;
 
 import java.time.LocalDate;
 
@@ -17,7 +18,7 @@ public class PaymentviewController
     @javafx.fxml.FXML
     private TextField totalBilllAmountTextField;
     @javafx.fxml.FXML
-    private ComboBox<Payment> orderIdComboBox;
+    private ComboBox<String> orderIdComboBox;
     @javafx.fxml.FXML
     private Label buyerIdLabel;
     @javafx.fxml.FXML
@@ -51,7 +52,7 @@ public class PaymentviewController
     @javafx.fxml.FXML
     private TableColumn<Payment, Float> totalBillAmountCol;
     @javafx.fxml.FXML
-    private ComboBox<Payment> paymentMethodComboBox;
+    private ComboBox<String> paymentMethodComboBox;
     @javafx.fxml.FXML
     private Label paymentDateLabel;
     @javafx.fxml.FXML
@@ -61,6 +62,17 @@ public class PaymentviewController
 
     @javafx.fxml.FXML
     public void initialize() {
+        amountPaidCol.setCellValueFactory(new PropertyValueFactory<>("amountPaid"));
+        buyerIdCol.setCellValueFactory(new PropertyValueFactory<>("buyerId"));
+        orderIdCol.setCellValueFactory(new PropertyValueFactory<>("orderId"));
+        paymentDateCol.setCellValueFactory(new PropertyValueFactory<>("paymentDate"));
+        paymentMethodCol.setCellValueFactory(new PropertyValueFactory<>("paymentMethod"));
+        paymentIdCol.setCellValueFactory(new PropertyValueFactory<>("paymentId"));
+        totalBillAmountCol.setCellValueFactory(new PropertyValueFactory<>("totalBillAmount"));
+        transactionIdCol.setCellValueFactory(new PropertyValueFactory<>("trasactionId"));
+
+        orderIdComboBox.getItems().addAll("ORD-101, ORD-102", "ORD-103");
+        paymentMethodComboBox.getItems().addAll("Bkash", "Nagad", "Bank Transfer");
     }
 
     @javafx.fxml.FXML

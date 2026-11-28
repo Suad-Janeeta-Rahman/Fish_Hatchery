@@ -1,6 +1,7 @@
 package com.example.fish_hatchery.suad_2521067.user.client;
 
 import javafx.scene.control.*;
+import javafx.scene.control.cell.PropertyValueFactory;
 
 import java.time.LocalDate;
 
@@ -19,7 +20,7 @@ public class RatingviewController
     @javafx.fxml.FXML
     private TableColumn<Rating, String> ratingIdCol;
     @javafx.fxml.FXML
-    private ComboBox<Rating> starRatingComboBox;
+    private ComboBox<String> starRatingComboBox;
     @javafx.fxml.FXML
     private Label ratingIIdLabel;
     @javafx.fxml.FXML
@@ -31,7 +32,7 @@ public class RatingviewController
     @javafx.fxml.FXML
     private DatePicker ratingDatePicker;
     @javafx.fxml.FXML
-    private ComboBox<Rating> orderIdComboBox;
+    private ComboBox<String> orderIdComboBox;
     @javafx.fxml.FXML
     private TableColumn<Rating, String> orderIdCol;
     @javafx.fxml.FXML
@@ -39,7 +40,7 @@ public class RatingviewController
     @javafx.fxml.FXML
     private TableColumn<Rating, String> buyerIdCol;
     @javafx.fxml.FXML
-    private ComboBox<Rating> survivalQualityComboBox;
+    private ComboBox<String> survivalQualityComboBox;
     @javafx.fxml.FXML
     private TextField ratingIIdTextField;
     @javafx.fxml.FXML
@@ -55,6 +56,17 @@ public class RatingviewController
 
     @javafx.fxml.FXML
     public void initialize() {
+        buyerIdCol.setCellValueFactory(new PropertyValueFactory<>("buyerId"));
+        orderIdCol.setCellValueFactory(new PropertyValueFactory<>("orderId"));
+        ratingDateCol.setCellValueFactory(new PropertyValueFactory<>("ratingDate"));
+        ratingIdCol.setCellValueFactory(new PropertyValueFactory<>("ratingId"));
+        speciedNameCol.setCellValueFactory(new PropertyValueFactory<>("speciesName"));
+        starRatingCol.setCellValueFactory(new PropertyValueFactory<>("starRating"));
+        survivalQualityCol.setCellValueFactory(new PropertyValueFactory<>("survivalQuality"));
+
+        orderIdComboBox.getItems().addAll("ORD-101", "ORD-102", "ORD-103");
+        starRatingComboBox.getItems().addAll("5 - Good", "4 - Average", "3 - Poor");
+        survivalQualityComboBox.getItems().addAll("High", "Moderate", "Low");
     }
 
     @javafx.fxml.FXML

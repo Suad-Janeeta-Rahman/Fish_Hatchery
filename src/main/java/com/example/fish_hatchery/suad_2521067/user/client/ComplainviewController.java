@@ -1,13 +1,14 @@
 package com.example.fish_hatchery.suad_2521067.user.client;
 
 import javafx.scene.control.*;
+import javafx.scene.control.cell.PropertyValueFactory;
 
 import java.time.LocalDate;
 
 public class ComplainviewController
 {
     @javafx.fxml.FXML
-    private ComboBox<Complain> issueCategoryComboBox;
+    private ComboBox<String> issueCategoryComboBox;
     @javafx.fxml.FXML
     private TableColumn<Complain, String> speciesNameCol;
     @javafx.fxml.FXML
@@ -15,7 +16,7 @@ public class ComplainviewController
     @javafx.fxml.FXML
     private TextField complainIDTextField;
     @javafx.fxml.FXML
-    private ComboBox<Complain> orderIdComboBox;
+    private ComboBox<String> orderIdComboBox;
     @javafx.fxml.FXML
     private Label buyerIdLabel;
     @javafx.fxml.FXML
@@ -59,6 +60,17 @@ public class ComplainviewController
 
     @javafx.fxml.FXML
     public void initialize() {
+        affectedQuantityCol.setCellValueFactory(new PropertyValueFactory<>("affectedQuantity"));
+        buyerIdCol.setCellValueFactory(new PropertyValueFactory<>("buyerId"));
+        complainIdCol.setCellValueFactory(new PropertyValueFactory<>("complainId"));
+        complaintDateCol.setCellValueFactory(new PropertyValueFactory<>("complaintDate"));
+        descriptionCol.setCellValueFactory(new PropertyValueFactory<>("description"));
+        issueCategoryCol.setCellValueFactory(new PropertyValueFactory<>("issuecategory"));
+        orderIdCol.setCellValueFactory(new PropertyValueFactory<>("orderId"));
+        speciesNameCol.setCellValueFactory(new PropertyValueFactory<>("speciesName"));
+
+        issueCategoryComboBox.getItems().addAll("High Fingerling Mortality", "Wrong Species Delivered", "Late Delivery");
+        orderIdComboBox.getItems().addAll("ORD-101","ORD-2","ORD-3");
     }
 
     @javafx.fxml.FXML
