@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="441.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.sayma_2531636.user.commercial_sales_manager.CustomerOrderHistoryController">
+   <children>
+      <Label fx:id="customerOrderHistoryLabel" layoutX="130.0" layoutY="22.0" text="CUSTOMER ORDER HISTORY">
+         <font>
+            <Font name="Arial Bold" size="24.0" />
+         </font>
+      </Label>
+      <Text layoutX="22.0" layoutY="84.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Customer ID :" />
+      <ComboBox fx:id="customerIdComboBox" layoutX="103.0" layoutY="67.0" prefWidth="150.0" promptText="Select customer id" />
+      <Button layoutX="303.0" layoutY="67.0" mnemonicParsing="false" onAction="#viewOrderHistoryButtonOA" text="View Order History" />
+      <TableView fx:id="tableViewId" layoutX="22.0" layoutY="117.0" prefHeight="106.0" prefWidth="558.0">
+        <columns>
+          <TableColumn fx:id="orderIdTableColumn" prefWidth="75.0" text="Order ID" />
+          <TableColumn fx:id="productTableColumn" prefWidth="75.0" text="Product" />
+            <TableColumn fx:id="quantityTableColumn" prefWidth="75.0" text="Quantity" />
+            <TableColumn fx:id="orderDateTableColumn" prefWidth="92.7999267578125" text="Order Date" />
+            <TableColumn fx:id="statusTableColumn" prefWidth="84.800048828125" text="Status" />
+            <TableColumn fx:id="remarksTableColumn" prefWidth="155.20001220703125" text="Remarks" />
+        </columns>
+      </TableView>
+      <Text layoutX="22.0" layoutY="256.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Order ID :" />
+      <TextField fx:id="orderIdTextField" layoutX="82.0" layoutY="239.0" />
+      <Text layoutX="22.0" layoutY="287.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Remarks :" />
+      <Button layoutX="362.0" layoutY="323.0" mnemonicParsing="false" onAction="#updateRemarksButtonOA" text="Update Remarks " />
+      <Button layoutX="482.0" layoutY="323.0" mnemonicParsing="false" onAction="#clearButtonOA" text="Clear" />
+      <Label fx:id="messageLabel" layoutX="392.0" layoutY="370.0" text="Message" />
+      <TextField fx:id="remarksTextField" layoutX="83.0" layoutY="270.0" prefHeight="44.0" prefWidth="150.0" />
+   </children>
+</AnchorPane>
