@@ -3,6 +3,8 @@ package com.example.fish_hatchery.suad_2521067.user.managingDirector;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
 
+import java.awt.event.ActionEvent;
+
 public class MortalityClaimviewController
 {
     @javafx.fxml.FXML
