@@ -41,7 +41,7 @@
           <TableColumn fx:id="productTableColumn" prefWidth="124.800048828125" text="Product" />
             <TableColumn fx:id="requestedTableColumn" prefWidth="148.0" text="Requested" />
             <TableColumn fx:id="stockTableColumn" prefWidth="89.5999755859375" text="Stock" />
-            <TableColumn fx:id="statudTableColumn" prefWidth="105.60009765625" text="Status" />
+            <TableColumn fx:id="statusTableColumn" prefWidth="105.60009765625" text="Status" />
         </columns>
       </TableView>
    </children>
