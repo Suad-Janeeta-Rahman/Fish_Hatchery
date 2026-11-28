@@ -1,6 +1,7 @@
 package com.example.fish_hatchery.suad_2521067.user.client;
 
 import javafx.scene.control.*;
+import javafx.scene.control.cell.PropertyValueFactory;
 
 public class BrowseFishSpeciesviewController
 {
@@ -15,7 +16,7 @@ public class BrowseFishSpeciesviewController
     @javafx.fxml.FXML
     private TableColumn<BrowseFishSpecies, String> availableSizeCol;
     @javafx.fxml.FXML
-    private ComboBox<BrowseFishSpecies> speciesNameCombobox;
+    private ComboBox<String> speciesNameCombobox;
     @javafx.fxml.FXML
     private TableColumn<BrowseFishSpecies, Float> priceCol;
     @javafx.fxml.FXML
@@ -39,6 +40,13 @@ public class BrowseFishSpeciesviewController
 
     @javafx.fxml.FXML
     public void initialize() {
+        availableSizeCol.setCellValueFactory(new PropertyValueFactory<>());
+        priceCol.setCellValueFactory(new PropertyValueFactory<>());
+        speciesIdCol.setCellValueFactory(new PropertyValueFactory<>());
+        speciesnameCol.setCellValueFactory(new PropertyValueFactory<>());
+        isAvailablecol.setCellValueFactory(new PropertyValueFactory<>());
+
+        speciesNameCombobox.getItems().addAll("Rui", "Hilsha", "Carp");
     }
 
     @javafx.fxml.FXML

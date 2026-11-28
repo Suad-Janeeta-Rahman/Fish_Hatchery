@@ -1,6 +1,7 @@
 package com.example.fish_hatchery.suad_2521067.user.client;
 
 import javafx.scene.control.*;
+import javafx.scene.control.cell.PropertyValueFactory;
 
 public class orderviewController
 {
@@ -33,7 +34,7 @@ public class orderviewController
     @javafx.fxml.FXML
     private TextField buyerIdTextField;
     @javafx.fxml.FXML
-    private ComboBox<Order> speciesNameComboBox;
+    private ComboBox<String> speciesNameComboBox;
     @javafx.fxml.FXML
     private TableView<Order> tableView;
     @javafx.fxml.FXML
@@ -53,12 +54,22 @@ public class orderviewController
     @javafx.fxml.FXML
     private TableColumn<Order, Float> totalPriceCol;
     @javafx.fxml.FXML
-    private ComboBox<Order> batchIdComboBox;
+    private ComboBox<String> batchIdComboBox;
     @javafx.fxml.FXML
     private Label requestedDeliveryDateLabel;
 
     @javafx.fxml.FXML
     public void initialize() {
+        batchIdCol.setCellValueFactory(new PropertyValueFactory<>("batchId"));
+        buyerIdCol.setCellValueFactory(new PropertyValueFactory<>("buyerId"));
+        deliveryAddressCol.setCellValueFactory(new PropertyValueFactory<>("deliveryAddress"));
+        orderIdCol.setCellValueFactory(new PropertyValueFactory<>("orderId"));
+        orderQuantityCol.setCellValueFactory(new PropertyValueFactory<>("orderQuantity"));
+        speciesNameCol.setCellValueFactory(new PropertyValueFactory<>("speciesName"));
+        totalPriceCol.setCellValueFactory(new PropertyValueFactory<>("totalPrice"));
+
+        batchIdComboBox.getItems().addAll("BATCH-101", "BATCH-102", "BATCH-103");
+        speciesNameComboBox.getItems().addAll("Rui", "hilsha", "Carp");
     }
 
     @javafx.fxml.FXML

@@ -4,6 +4,7 @@ import javafx.scene.control.ComboBox;
 import javafx.scene.control.Label;
 import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
+import javafx.scene.control.cell.PropertyValueFactory;
 
 import java.time.LocalDate;
 
@@ -20,12 +21,18 @@ public class OrderHistoryviewController
     @javafx.fxml.FXML
     private TableView<OrderHistory> tableView;
     @javafx.fxml.FXML
-    private ComboBox<OrderHistory> speciesNameComboBox;
+    private ComboBox<String> speciesNameComboBox;
     @javafx.fxml.FXML
     private Label orderHistoryFilter;
 
     @javafx.fxml.FXML
     public void initialize() {
+        amountCol.setCellValueFactory(new PropertyValueFactory<>("amount"));
+        dateCol.setCellValueFactory(new PropertyValueFactory<>("date"));
+        quantityCol.setCellValueFactory(new PropertyValueFactory<>("quantity"));
+        speciesNameCol.setCellValueFactory(new PropertyValueFactory<>("speciesName"));
+
+        speciesNameComboBox.getItems().addAll("Rui", "Hilsha", "Carp");
     }
 
     @javafx.fxml.FXML
