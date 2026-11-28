@@ -7,19 +7,19 @@ public class orderviewController
     @javafx.fxml.FXML
     private TextField totalPriceTextField;
     @javafx.fxml.FXML
-    private TableColumn speciesNameCol;
+    private TableColumn<Order, String> speciesNameCol;
     @javafx.fxml.FXML
     private Label orderLabel;
     @javafx.fxml.FXML
     private Label totalPriceLabel;
     @javafx.fxml.FXML
-    private TableColumn batchIdCol;
+    private TableColumn<Order, String> batchIdCol;
     @javafx.fxml.FXML
     private Label buyerIdLabel;
     @javafx.fxml.FXML
     private DatePicker requestedDeliveryDatePicker;
     @javafx.fxml.FXML
-    private TableColumn buyerIdCol;
+    private TableColumn<Order, String> buyerIdCol;
     @javafx.fxml.FXML
     private Label speciesName;
     @javafx.fxml.FXML
@@ -27,33 +27,33 @@ public class orderviewController
     @javafx.fxml.FXML
     private Label orderIdLabel;
     @javafx.fxml.FXML
-    private TableColumn orderQuantityCol;
+    private TableColumn<Order, Integer> orderQuantityCol;
     @javafx.fxml.FXML
     private Label orderQuantityLabel;
     @javafx.fxml.FXML
     private TextField buyerIdTextField;
     @javafx.fxml.FXML
-    private ComboBox speciesNameComboBox;
+    private ComboBox<Order> speciesNameComboBox;
     @javafx.fxml.FXML
-    private TableView tableView;
+    private TableView<Order> tableView;
     @javafx.fxml.FXML
     private TextField orderIdtextField;
     @javafx.fxml.FXML
-    private TableColumn deliveryAddressCol;
+    private TableColumn<Order, String> deliveryAddressCol;
     @javafx.fxml.FXML
-    private TableColumn requestedDeliveryAddress;
+    private TableColumn<Order,String> requestedDeliveryAddress;
     @javafx.fxml.FXML
     private TextField deliveryAddressTextField;
     @javafx.fxml.FXML
-    private TableColumn orderIdCol;
+    private TableColumn<Order, String> orderIdCol;
     @javafx.fxml.FXML
     private TextField orderQuantityTextField;
     @javafx.fxml.FXML
     private Label batchIdLabel;
     @javafx.fxml.FXML
-    private TableColumn totalPriceCol;
+    private TableColumn<Order, Float> totalPriceCol;
     @javafx.fxml.FXML
-    private ComboBox batchIdComboBox;
+    private ComboBox<Order> batchIdComboBox;
     @javafx.fxml.FXML
     private Label requestedDeliveryDateLabel;
 

@@ -2,6 +2,8 @@ package com.example.fish_hatchery.suad_2521067.user.client;
 
 import javafx.scene.control.*;
 
+import java.time.LocalDate;
+
 public class RatingviewController
 {
     @javafx.fxml.FXML
@@ -9,45 +11,45 @@ public class RatingviewController
     @javafx.fxml.FXML
     private Label speciesNameLabel;
     @javafx.fxml.FXML
-    private TableColumn speciedNameCol;
+    private TableColumn<Rating, String> speciedNameCol;
     @javafx.fxml.FXML
-    private TableColumn starRatingCol;
+    private TableColumn<Rating, String > starRatingCol;
     @javafx.fxml.FXML
     private TextField buyerIdTextField;
     @javafx.fxml.FXML
-    private TableColumn ratingIdCol;
+    private TableColumn<Rating, String> ratingIdCol;
     @javafx.fxml.FXML
-    private ComboBox starRatingComboBox;
+    private ComboBox<Rating> starRatingComboBox;
     @javafx.fxml.FXML
     private Label ratingIIdLabel;
     @javafx.fxml.FXML
     private Label buyerIdlabel;
     @javafx.fxml.FXML
-    private TableView tableView;
+    private TableView<Rating> tableView;
     @javafx.fxml.FXML
     private TextField speciesNameTextField;
     @javafx.fxml.FXML
     private DatePicker ratingDatePicker;
     @javafx.fxml.FXML
-    private ComboBox orderIdComboBox;
+    private ComboBox<Rating> orderIdComboBox;
     @javafx.fxml.FXML
-    private TableColumn orderIdCol;
+    private TableColumn<Rating, String> orderIdCol;
     @javafx.fxml.FXML
     private Label starRatinglabel;
     @javafx.fxml.FXML
-    private TableColumn buyerIdCol;
+    private TableColumn<Rating, String> buyerIdCol;
     @javafx.fxml.FXML
-    private ComboBox survivalQualityComboBox;
+    private ComboBox<Rating> survivalQualityComboBox;
     @javafx.fxml.FXML
     private TextField ratingIIdTextField;
     @javafx.fxml.FXML
     private Label orderIdLabel;
     @javafx.fxml.FXML
-    private TableColumn survivalQualityCol;
+    private TableColumn<Rating, Integer> survivalQualityCol;
     @javafx.fxml.FXML
     private Label survivalQualityLabel;
     @javafx.fxml.FXML
-    private TableColumn ratingDateCol;
+    private TableColumn<Rating, LocalDate> ratingDateCol;
     @javafx.fxml.FXML
     private Label ratingDateLabel;
 
