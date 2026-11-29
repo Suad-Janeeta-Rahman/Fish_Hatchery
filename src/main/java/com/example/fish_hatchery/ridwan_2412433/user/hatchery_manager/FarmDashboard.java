@@ -1,7 +1,6 @@
 package com.example.fish_hatchery.ridwan_2412433.user.hatchery_manager;
-import java.io.Serializable;
 
-public class FarmDashboard implements Serializable {
+public class FarmDashboard {
     private int totalPonds;
     private int totalFish;
     private int totalBatches;

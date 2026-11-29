@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="497.0" prefWidth="778.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.ridwan_2412433.user.aquatic_pathologist.TreatmentPrescriptionController">
+   <children>
+      <Label layoutX="324.0" layoutY="10.0" text="Treatment Prescription">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Label>
+      <Button layoutX="16.0" layoutY="13.0" mnemonicParsing="false" onAction="#backButtonOA" prefHeight="25.0" prefWidth="93.0" text="Back" />
+      <Label layoutX="49.0" layoutY="65.0" text="Prescription Id:" />
+      <Label layoutX="271.0" layoutY="65.0" text="Case Id:" />
+      <Label layoutX="488.0" layoutY="65.0" text="Medicine Id:" />
+      <Label layoutX="49.0" layoutY="96.0" text="Medicine Name:" />
+      <Label layoutX="271.0" layoutY="96.0" text="Dosage:" />
+      <Label layoutX="488.0" layoutY="96.0" text="Frequency:" />
+      <Label layoutX="49.0" layoutY="127.0" text="Duration:" />
+      <Label layoutX="271.0" layoutY="127.0" text="Prescribed Date:" />
+      <TextField fx:id="prescriptionIdTextField" layoutX="131.0" layoutY="61.0" prefHeight="25.0" prefWidth="124.0" />
+      <TextField fx:id="medicineNameTextField" layoutX="140.0" layoutY="92.0" prefHeight="25.0" prefWidth="124.0" />
+      <TextField fx:id="durationTextField" layoutX="109.0" layoutY="123.0" prefHeight="25.0" prefWidth="124.0" />
+      <TextField fx:id="dosageTextField" layoutX="324.0" layoutY="92.0" prefHeight="25.0" prefWidth="124.0" />
+      <TextField fx:id="medicineIdTextField" layoutX="560.0" layoutY="61.0" prefHeight="25.0" prefWidth="124.0" />
+      <TextField fx:id="caseIdTextField" layoutX="315.0" layoutY="61.0" prefHeight="25.0" prefWidth="124.0" />
+      <ComboBox fx:id="frequencyComboBox" layoutX="553.0" layoutY="92.0" prefWidth="150.0" />
+      <DatePicker fx:id="prescribedDatePicker" layoutX="361.0" layoutY="123.0" prefHeight="25.0" prefWidth="150.0" />
+      <Line endX="646.0" layoutX="117.0" layoutY="195.0" startX="-100.0" />
+      <Label layoutX="31.0" layoutY="212.0" text="Prescribed Date:" />
+      <DatePicker fx:id="filterDatePicker" layoutX="121.0" layoutY="208.0" prefHeight="25.0" prefWidth="150.0" />
+      <Button layoutX="429.0" layoutY="161.0" mnemonicParsing="false" onAction="#savePrescriptionButtonOA" prefHeight="25.0" prefWidth="139.0" text="Save Prescription" />
+      <Button layoutX="559.0" layoutY="208.0" mnemonicParsing="false" onAction="#refreshButtonOA" prefHeight="25.0" prefWidth="139.0" text="Refresh" />
+      <Button layoutX="379.0" layoutY="208.0" mnemonicParsing="false" onAction="#filterButtonOA" prefHeight="25.0" prefWidth="139.0" text="Filter" />
+      <Button layoutX="580.0" layoutY="161.0" mnemonicParsing="false" onAction="#updatePrescriptionButtonOA" prefHeight="25.0" prefWidth="139.0" text="Update Prescription" />
+      <TableView fx:id="prescriptionTableView" layoutX="4.0" layoutY="260.0" prefHeight="225.0" prefWidth="770.0">
+        <columns>
+          <TableColumn fx:id="prescriptionIdCol" prefWidth="96.0" text="Prescription ID" />
+          <TableColumn fx:id="caseIdCol" prefWidth="81.0" text="Case ID" />
+            <TableColumn fx:id="medicineIdCol" prefWidth="85.0" text="Medicine ID" />
+            <TableColumn fx:id="medicineNameCol" prefWidth="103.0" text="Medicine Name" />
+            <TableColumn fx:id="dosageCol" prefWidth="84.0" text="Dosage" />
+            <TableColumn fx:id="frequencyCol" prefWidth="111.0" text="Frequency" />
+            <TableColumn fx:id="durationCol" prefWidth="106.0" text="Duration" />
+            <TableColumn fx:id="prescribedDateCol" prefWidth="103.0" text="Date" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

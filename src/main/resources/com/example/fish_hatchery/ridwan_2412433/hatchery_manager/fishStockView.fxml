@@ -9,7 +9,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="515.0" prefWidth="768.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.ridwan_2412433.user.hatchery_manager.FishStockController">
    <children>
       <Label layoutX="297.0" layoutY="4.0" text="Fish Stock Management">
@@ -35,10 +34,10 @@
       <ComboBox fx:id="fishSpeciesComboBox" layoutX="260.0" layoutY="54.0" prefHeight="25.0" prefWidth="128.0" />
       <ComboBox fx:id="stockStatusComboBox" layoutX="625.0" layoutY="105.0" prefHeight="25.0" prefWidth="128.0" />
       <Button layoutX="181.0" layoutY="144.0" mnemonicParsing="false" onAction="#saveStockButtonOA" prefHeight="25.0" prefWidth="364.0" text="Save Stock" />
-      <Button layoutX="560.0" layoutY="179.0" mnemonicParsing="false" onAction="#refreshButtonOA" prefHeight="25.0" prefWidth="88.0" text="Refresh" />
-      <Button layoutX="314.0" layoutY="179.0" mnemonicParsing="false" onAction="#filterButtonOA" text="Filter &amp; Load" />
-      <Button layoutX="72.0" layoutY="179.0" mnemonicParsing="false" onAction="#updateStockButtonOA" text="Update Stock" />
-      <TableView fx:id="fishStockTableView" layoutX="15.0" layoutY="229.0" prefHeight="244.0" prefWidth="741.0">
+      <Button layoutX="634.0" layoutY="204.0" mnemonicParsing="false" onAction="#refreshButtonOA" prefHeight="25.0" prefWidth="88.0" text="Refresh" />
+      <Button layoutX="512.0" layoutY="204.0" mnemonicParsing="false" onAction="#filterButtonOA" text="Filter &amp; Load" />
+      <Button layoutX="72.0" layoutY="145.0" mnemonicParsing="false" onAction="#updateStockButtonOA" text="Update Stock" />
+      <TableView fx:id="fishStockTableView" layoutX="15.0" layoutY="264.0" prefHeight="244.0" prefWidth="741.0">
         <columns>
           <TableColumn fx:id="stockIdCol" prefWidth="109.0" text="Stock ID" />
           <TableColumn fx:id="speciesCol" prefWidth="92.0" text="Species" />
@@ -50,5 +49,9 @@
             <TableColumn fx:id="statusCol" prefWidth="95.0" text="Status" />
         </columns>
       </TableView>
+      <Label layoutX="28.0" layoutY="208.0" text="Fish Species:" />
+      <ComboBox fx:id="filterSpeciesComboBox" layoutX="96.0" layoutY="204.0" prefHeight="25.0" prefWidth="128.0" />
+      <Label layoutX="236.0" layoutY="208.0" text="Stock Status:" />
+      <ComboBox fx:id="filterStatusComboBox" layoutX="307.0" layoutY="204.0" prefHeight="25.0" prefWidth="128.0" />
    </children>
 </AnchorPane>

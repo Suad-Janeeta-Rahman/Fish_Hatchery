@@ -11,14 +11,9 @@ import javafx.stage.Stage;
 
 import java.io.IOException;
 import java.util.ArrayList;
-import java.io.File;
-import java.io.FileInputStream;
-import java.io.FileOutputStream;
-import java.io.ObjectInputStream;
-import java.io.ObjectOutputStream;
 
-public class FarmDashboardController
-{
+public class FarmDashboardController {
+
     @javafx.fxml.FXML
     private TableView<FarmDashboard> dashboardTableView;
     @javafx.fxml.FXML
@@ -58,11 +53,12 @@ public class FarmDashboardController
     @javafx.fxml.FXML
     private CheckBox abnormalOnlyCheckBox;
 
-    private ArrayList<FarmDashboard> dashboardList = new ArrayList<>();
-    private final String FILE_NAME = "farm_dashboard_data.bin";
+    private ArrayList<FarmDashboard> dashboardList;
 
     @javafx.fxml.FXML
     public void initialize() {
+        dashboardList = new ArrayList<>();
+
         pondsCol.setCellValueFactory(new PropertyValueFactory<>("totalPonds"));
         fishCol.setCellValueFactory(new PropertyValueFactory<>("totalFish"));
         batchesCol.setCellValueFactory(new PropertyValueFactory<>("totalBatches"));
@@ -71,6 +67,11 @@ public class FarmDashboardController
 
         statusFilterComboBox.getItems().addAll("All", "Optimal", "Warning", "Critical");
         inputStatusComboBox.getItems().addAll("Optimal", "Warning", "Critical");
+
+        if (!dashboardList.isEmpty()) {
+            dashboardTableView.getItems().addAll(dashboardList);
+            updateSummaryLabels(dashboardList.get(dashboardList.size() - 1));
+        }
     }
 
     private void showAlert(Alert.AlertType alertType, String title, String message) {
@@ -90,7 +91,7 @@ public class FarmDashboardController
     }
 
     private void switchScene(ActionEvent event, String fxmlFileName) throws IOException {
-        Parent root = FXMLLoader.load(getClass().getResource(fxmlFileName));
+        Parent root = FXMLLoader.load(getClass().getResource("/com/example/fish_hatchery/ridwan_2412433/hatchery_manager/" + fxmlFileName));
         Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
         stage.setScene(new Scene(root));
         stage.show();
@@ -112,29 +113,19 @@ public class FarmDashboardController
     }
 
     @javafx.fxml.FXML
-    public void refreshButton(ActionEvent actionEvent) throws IOException, ClassNotFoundException {
+    public void refreshButton(ActionEvent actionEvent) {
         statusFilterComboBox.setValue(null);
         filterDatePicker.setValue(null);
         abnormalOnlyCheckBox.setSelected(false);
 
-        File file = new File(FILE_NAME);
-        if (!file.exists()) {
-            showAlert(Alert.AlertType.ERROR, "No Data", "No saved file found yet.");
+        if (dashboardList.isEmpty()) {
+            showAlert(Alert.AlertType.ERROR, "No Data", "No saved data found yet.");
             return;
         }
 
-        FileInputStream fis = new FileInputStream(file);
-        ObjectInputStream ois = new ObjectInputStream(fis);
-        dashboardList = (ArrayList<FarmDashboard>) ois.readObject();
-        ois.close();
-        fis.close();
-
         dashboardTableView.getItems().clear();
         dashboardTableView.getItems().addAll(dashboardList);
-
-        if (!dashboardList.isEmpty()) {
-            updateSummaryLabels(dashboardList.get(dashboardList.size() - 1));
-        }
+        updateSummaryLabels(dashboardList.get(dashboardList.size() - 1));
     }
 
     @javafx.fxml.FXML
@@ -177,7 +168,7 @@ public class FarmDashboardController
     }
 
     @javafx.fxml.FXML
-    public void saveButton(ActionEvent actionEvent) throws IOException, ClassNotFoundException {
+    public void saveButton(ActionEvent actionEvent) {
         if (totalPondsTextField.getText().isEmpty()) {
             showAlert(Alert.AlertType.ERROR, "Validation Error", "Please enter Total Ponds.");
             return;
@@ -207,23 +198,8 @@ public class FarmDashboardController
 
         String status = inputStatusComboBox.getValue();
 
-        File file = new File(FILE_NAME);
-        if (file.exists()) {
-            FileInputStream fis = new FileInputStream(file);
-            ObjectInputStream ois = new ObjectInputStream(fis);
-            dashboardList = (ArrayList<FarmDashboard>) ois.readObject();
-            ois.close();
-            fis.close();
-        }
-
         FarmDashboard newRecord = new FarmDashboard(ponds, fish, batches, mortality, status);
         dashboardList.add(newRecord);
-
-        FileOutputStream fos = new FileOutputStream(file);
-        ObjectOutputStream oos = new ObjectOutputStream(fos);
-        oos.writeObject(dashboardList);
-        oos.close();
-        fos.close();
 
         updateSummaryLabels(newRecord);
 
@@ -233,7 +209,7 @@ public class FarmDashboardController
         totalMortalityTextField.clear();
         inputStatusComboBox.setValue(null);
 
-        showAlert(Alert.AlertType.INFORMATION, "Saved", "Data saved to file! Click Refresh to view in table.");
+        showAlert(Alert.AlertType.INFORMATION, "Saved", "Data saved to list! Click Refresh to view in table.");
     }
 
     @javafx.fxml.FXML
@@ -247,6 +223,7 @@ public class FarmDashboardController
     }
 
     @javafx.fxml.FXML
-    public void signOutButton(ActionEvent actionEvent) {
+    public void signOutButton(ActionEvent actionEvent) throws IOException {
+        //
     }
 }

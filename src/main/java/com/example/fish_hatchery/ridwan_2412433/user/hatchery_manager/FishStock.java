@@ -1,5 +1,6 @@
 package com.example.fish_hatchery.ridwan_2412433.user.hatchery_manager;
 
+
 public class FishStock {
     private int stockId;
     private String fishSpecies;
