@@ -11,7 +11,7 @@
 <?import javafx.scene.text.Font?>
 
 
-<AnchorPane prefHeight="639.0" prefWidth="919.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.suad_2521067.user.managingDirector.MortalityClaimviewController">
+<AnchorPane prefHeight="639.0" prefWidth="919.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.suad_2521067.managin_director_non_user.MortalityClaimviewController">
    <children>
       <Label fx:id="mortalityClaimLabel" layoutX="359.0" layoutY="38.0" text="Mortality Claim">
          <font>

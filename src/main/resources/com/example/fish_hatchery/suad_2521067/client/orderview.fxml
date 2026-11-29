@@ -12,7 +12,7 @@
 <?import javafx.scene.text.Font?>
 
 
-<AnchorPane prefHeight="662.0" prefWidth="867.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.suad_2521067.user.client.orderviewController">
+<AnchorPane prefHeight="662.0" prefWidth="867.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.suad_2521067.client_non_user.orderviewController">
    <children>
       <Label fx:id="batchIdLabel" layoutX="15.0" layoutY="152.0" text="Batch ID:" />
       <ComboBox fx:id="speciesNameComboBox" layoutX="102.0" layoutY="178.0" prefWidth="150.0" />

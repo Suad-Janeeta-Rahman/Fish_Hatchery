@@ -11,7 +11,7 @@
 <?import javafx.scene.text.Font?>
 
 
-<AnchorPane prefHeight="646.0" prefWidth="904.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.suad_2521067.user.managingDirector.FishPricingviewController">
+<AnchorPane prefHeight="646.0" prefWidth="904.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.suad_2521067.managin_director_non_user.FishPricingviewController">
    <children>
       <Label fx:id="fishPriicingLabel" layoutX="356.0" layoutY="52.0" text="FISH PRICING">
          <font>
