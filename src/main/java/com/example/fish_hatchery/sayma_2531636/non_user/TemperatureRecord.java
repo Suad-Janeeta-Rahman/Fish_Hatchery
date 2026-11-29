@@ -1,4 +1,4 @@
-package com.example.fish_hatchery.sayma_2531636.user.Incubation_Technician;
+package com.example.fish_hatchery.sayma_2531636.non_user;
 
 public class TemperatureRecord {
     private String jarId ;
