@@ -6,7 +6,7 @@
 <?import javafx.scene.text.Font?>
 
 
-<AnchorPane prefHeight="654.0" prefWidth="890.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.suad_2521067.user.managingDirector.DashboardviewController">
+<AnchorPane prefHeight="654.0" prefWidth="890.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.suad_2521067.managin_director_non_user.DashboardviewController">
    <children>
       <Button layoutX="120.0" layoutY="466.0" mnemonicParsing="false" onAction="#mortalityClaimMouseclick" prefHeight="56.0" prefWidth="280.0" text="MORTALITY CLAIM" />
       <Button layoutX="305.0" layoutY="570.0" mnemonicParsing="false" onAction="#logoutMouseClick" prefHeight="56.0" prefWidth="280.0" text="Log Out" />

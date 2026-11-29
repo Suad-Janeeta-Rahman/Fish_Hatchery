@@ -6,7 +6,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="598.0" prefWidth="877.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.suad_2521067.user.client.LogInviewController">
+<AnchorPane prefHeight="598.0" prefWidth="877.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.suad_2521067.client_non_user.LogInviewController">
    <children>
       <TextField fx:id="enterIdTextField" layoutX="387.0" layoutY="146.0" prefHeight="62.0" prefWidth="290.0" />
       <TextField fx:id="enterPasswordTextField" layoutX="387.0" layoutY="247.0" prefHeight="62.0" prefWidth="290.0" />

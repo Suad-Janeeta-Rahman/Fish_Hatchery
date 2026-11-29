@@ -10,7 +10,7 @@
 <?import javafx.scene.text.Font?>
 
 
-<AnchorPane prefHeight="665.0" prefWidth="843.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.suad_2521067.user.managingDirector.ProfitReportviewController">
+<AnchorPane prefHeight="665.0" prefWidth="843.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.suad_2521067.managin_director_non_user.ProfitReportviewController">
    <children>
       <Label fx:id="profitReportLabel" layoutX="337.0" layoutY="40.0" text="PROFIT REPORT">
          <font>

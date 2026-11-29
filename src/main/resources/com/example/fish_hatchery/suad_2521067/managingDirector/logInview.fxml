@@ -7,7 +7,7 @@
 <?import javafx.scene.text.Font?>
 
 
-<AnchorPane prefHeight="625.0" prefWidth="883.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.suad_2521067.user.managingDirector.LogInviewController">
+<AnchorPane prefHeight="625.0" prefWidth="883.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.suad_2521067.managin_director_non_user.LogInviewController">
    <children>
       <Label fx:id="managingDirectorLabel" layoutX="254.0" layoutY="63.0" text="MANAGING DIRECTOR LOGIN">
          <font>

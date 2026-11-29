@@ -6,7 +6,7 @@
 <?import javafx.scene.text.Font?>
 
 
-<AnchorPane prefHeight="654.0" prefWidth="930.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.suad_2521067.user.client.DashboardviewController">
+<AnchorPane prefHeight="654.0" prefWidth="930.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.suad_2521067.client_non_user.DashboardviewController">
    <children>
       <Label fx:id="clientDashboardLabel" layoutX="353.0" layoutY="41.0" text="CLIENT DASHBOARD">
          <font>
