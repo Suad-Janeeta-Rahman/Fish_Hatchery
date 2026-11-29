@@ -1,50 +1,96 @@
 package com.example.fish_hatchery.sayma_2531636.user.commercial_sales_manager;
 
 import javafx.event.ActionEvent;
-import javafx.scene.control.Label;
+import javafx.fxml.FXML;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Node;
+import javafx.scene.Parent;
+import javafx.scene.Scene;
+import javafx.scene.control.Button;
+import javafx.stage.Stage;
 
-public class CommercialSalesManagerDashBoardController
-{
-    @javafx.fxml.FXML
-    private Label commercialSalesManagerDashboardLabel;
+import java.io.IOException;
+import java.net.URL;
 
-    @javafx.fxml.FXML
-    public void initialize() {
+public class CommercialSalesManagerDashBoardController {
+
+    @FXML
+    private Button customerRegistrationButton;
+
+    @FXML
+    private Button availableFishStockCheckButton;
+
+    @FXML
+    private Button customerOrderRegistrationButton;
+
+    @FXML
+    private Button orderAvailabilityVerificationButton;
+
+    @FXML
+    private Button fishOrderManagementButton;
+
+    @FXML
+    private Button orderStatusTrackingButton;
+
+    @FXML
+    private Button customerSalesRecordManagementButton;
+
+    @FXML
+    private Button salesReportGenerationButton;
+
+    @FXML
+    private void customerRegistrationButtonOA(ActionEvent event) {
+        switchScene(event, "CustomerRegistration.fxml");
     }
 
-    @javafx.fxml.FXML
-    public void customerOrderRegistrationButonOA(ActionEvent actionEvent) {
+    @FXML
+    private void availableFishStockCheckButtonOA(ActionEvent event) {
+        switchScene(event, "CheckStock.fxml");
     }
 
-    @javafx.fxml.FXML
-    public void OrderAvailabilityVerificationButtonOA(ActionEvent actionEvent) {
+    @FXML
+    private void customerOrderRegistrationButtonOA(ActionEvent event) {
+        switchScene(event, "OrderRegistration.fxml");
     }
 
-    @javafx.fxml.FXML
-    public void customerSalesRecordManagementByttonOA(ActionEvent actionEvent) {
+    @FXML
+    private void orderAvailabilityVerificationButtonOA(ActionEvent event) {
+        switchScene(event, "OrderAvailability.fxml");
     }
 
-    @javafx.fxml.FXML
-    public void orderStatusTrackingButtonOA(ActionEvent actionEvent) {
+    @FXML
+    private void fishOrderManagementButtonOA(ActionEvent event) {
+        switchScene(event, "OrderManagement.fxml");
     }
 
-    @javafx.fxml.FXML
-    public void availableFishStockCheckButtonOA(ActionEvent actionEvent) {
+    @FXML
+    private void orderStatusTrackingButtonOA(ActionEvent event) {
+        switchScene(event, "OrderStatusTracking.fxml");
     }
 
-    @javafx.fxml.FXML
-    public void fishOrderManagementButtonOA(ActionEvent actionEvent) {
+    @FXML
+    private void customerSalesRecordManagementButtonOA(ActionEvent event) {
+        switchScene(event, "CustomerOrderHistory.fxml");
     }
 
-    @javafx.fxml.FXML
-    public void customerRegistrationButtonOA(ActionEvent actionEvent) {
+    @FXML
+    private void salesReportGenerationButtonOA(ActionEvent event) {
+        switchScene(event, "SalesReport.fxml");
     }
 
-    @javafx.fxml.FXML
-    public void salesReportGenerationButtonOA(ActionEvent actionEvent) {
-    }
-
-    @javafx.fxml.FXML
-    public void logOutButtonOA(ActionEvent actionEvent) {
+    private void switchScene(ActionEvent event, String fxmlFileName) {
+        try {
+            URL fxmlLocation = getClass().getResource(fxmlFileName);
+            if (fxmlLocation == null) {
+                System.err.println("FXML file not found: " + fxmlFileName);
+                return;
+            }
+            Parent root = FXMLLoader.load(fxmlLocation);
+            Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+            stage.setScene(new Scene(root));
+            stage.show();
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
     }
 }

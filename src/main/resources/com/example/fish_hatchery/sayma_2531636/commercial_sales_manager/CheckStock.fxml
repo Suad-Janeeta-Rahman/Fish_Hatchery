@@ -30,7 +30,7 @@
       </Text>
       <Button layoutX="365.0" layoutY="158.0" mnemonicParsing="false" onAction="#checkStockButtonOA" text="Check Stock" />
       <Button layoutX="457.0" layoutY="158.0" mnemonicParsing="false" onAction="#clearFilterButtonOA" text="Clear Filter" />
-      <Label fx:id="availableQuantityLabel" layoutX="365.0" layoutY="204.0" text="Available Quantity" />
+      <Label fx:id="messageLabel" layoutX="365.0" layoutY="204.0" text="Message" />
       <ComboBox fx:id="filterBySpeciesComboBox" layoutX="167.0" layoutY="73.0" prefWidth="150.0" />
       <ComboBox fx:id="filterBySizeComboBox" layoutX="146.0" layoutY="113.0" prefHeight="26.0" prefWidth="136.0" />
       <Text layoutX="24.0" layoutY="175.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Available Quantity :" />

@@ -1,12 +1,14 @@
 package com.example.fish_hatchery.sayma_2531636.user.commercial_sales_manager;
 
+import java.time.LocalDate;
+
 public class CheckStock {
     private String species ;
     private int availableQuantity ;
     private String size ;
-    private String lastUpdated ;
+    private LocalDate lastUpdated ;
 
-    public CheckStock(String species, int availableQuantity, String size, String lastUpdated) {
+    public CheckStock(String species, int availableQuantity, String size, LocalDate lastUpdated) {
         this.species = species;
         this.availableQuantity = availableQuantity;
         this.size = size;
@@ -25,7 +27,7 @@ public class CheckStock {
         return size;
     }
 
-    public String getLastUpdated() {
+    public LocalDate getLastUpdated() {
         return lastUpdated;
     }
 
@@ -41,9 +43,7 @@ public class CheckStock {
         this.size = size;
     }
 
-    public void setLastUpdated(String lastUpdated) {
+    public void setLastUpdated(LocalDate lastUpdated) {
         this.lastUpdated = lastUpdated;
     }
-
-
 }
