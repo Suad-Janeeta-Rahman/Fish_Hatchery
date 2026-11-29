@@ -20,7 +20,7 @@
       <Text layoutX="26.0" layoutY="81.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Jar ID :" />
       <ComboBox fx:id="jarIdComboBox" layoutX="70.0" layoutY="64.0" prefWidth="150.0" promptText="Enter jar id" />
       <Text layoutX="26.0" layoutY="113.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Temperature :" />
-      <TextField fx:id="temperatureTextField" layoutX="111.0" layoutY="96.0" text="Enter temperature" />
+      <TextField fx:id="temperatureTextField" layoutX="111.0" layoutY="96.0" />
       <Text layoutX="26.0" layoutY="148.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Reading Time :" />
       <Button layoutX="324.0" layoutY="131.0" mnemonicParsing="false" onAction="#saveButtonOA" text="Save " />
       <Button layoutX="400.0" layoutY="131.0" mnemonicParsing="false" onAction="#clearButtonOA" text="Clear" />
@@ -39,6 +39,8 @@
       </Label>
       <ComboBox fx:id="readingTimeComboBox" layoutX="110.0" layoutY="131.0" prefWidth="150.0" promptText="Select reading time" />
       <Label text="Label" />
-      <Label fx:id="messageLabel" layoutX="368.0" layoutY="166.0" text="Message" />
+      <Label fx:id="messageLabel" layoutX="324.0" layoutY="174.0" text="Message" />
+      <Text layoutX="324.0" layoutY="81.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Status :" />
+      <ComboBox fx:id="statusComboBox" layoutX="371.0" layoutY="64.0" prefWidth="150.0" promptText="Select Status" />
    </children>
 </AnchorPane>

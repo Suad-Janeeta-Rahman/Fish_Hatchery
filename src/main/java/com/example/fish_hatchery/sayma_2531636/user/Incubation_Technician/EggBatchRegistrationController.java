@@ -79,6 +79,8 @@ public class EggBatchRegistrationController
 
         tableViewId.getItems().add(eggBatch) ;
 
+        eggBatchList.add(eggBatch) ;
+
         messageLabel.setText("Egg Batch Registered Successfully") ;
     }
 }

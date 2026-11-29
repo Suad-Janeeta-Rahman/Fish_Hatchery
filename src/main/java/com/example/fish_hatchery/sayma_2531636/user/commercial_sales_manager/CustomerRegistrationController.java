@@ -4,6 +4,8 @@ import javafx.event.ActionEvent;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
 
+import java.util.ArrayList;
+
 public class CustomerRegistrationController
 {
     @javafx.fxml.FXML
@@ -29,6 +31,10 @@ public class CustomerRegistrationController
     @javafx.fxml.FXML
     private TextField contactNumberOrEmailtextField;
 
+    private ArrayList<CustomerRegistration> customerList = new ArrayList<>() ;
+    @javafx.fxml.FXML
+    private TextField customerIdTextField;
+
     @javafx.fxml.FXML
     public void initialize() {
         customerTypeComboBox.getItems().addAll("Fish Farm", "Fish Wholesaler", "Fish Retailer", "Aquaculture Business", "Individual Customer") ;
@@ -41,15 +47,34 @@ public class CustomerRegistrationController
 
     @javafx.fxml.FXML
     public void clearButtonOA(ActionEvent actionEvent) {
+        customerIdTextField.clear();
         customerNameTextField.clear() ;
         contactNumberOrEmailtextField.clear() ;
 
         customerTypeComboBox.setValue(null);
 
-        customerRegistrationLabel.setText("");
+       messageLabel.setText("");
+       generatedCustomerIdLabel.setText("") ;
+
     }
 
     @javafx.fxml.FXML
     public void submitButtonOA(ActionEvent actionEvent) {
+        System.out.println("Submit Button Clicked");
+
+        CustomerRegistration customer = new CustomerRegistration(
+                customerIdTextField.getText(),
+                customerTypeComboBox.getValue(),
+                customerNameTextField.getText(),
+                contactNumberOrEmailtextField.getText()
+        ) ;
+
+        tableViewId.getItems().add(customer) ;
+
+        customerList.add(customer) ;
+
+        messageLabel.setText("Customer Registered SuccessFully");
+        generatedCustomerIdLabel.setText("Customer ID :" + customer.getCustomerId());
+
     }
 }
