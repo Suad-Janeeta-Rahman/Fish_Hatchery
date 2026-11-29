@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="601.0" prefWidth="602.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.nihal_2520920.finance_manager_nonuser.FinancialTransactionController">
+   <children>
+      <TextField fx:id="transactionIdTextField" layoutX="34.0" layoutY="25.0" />
+      <ComboBox fx:id="transactionTypeComboBox" layoutX="34.0" layoutY="92.0" prefWidth="150.0" />
+      <TextField fx:id="amountTextField" layoutX="258.0" layoutY="25.0" />
+      <DatePicker fx:id="transactionDatePicker" layoutX="255.0" layoutY="92.0" />
+      <TextArea fx:id="descriptionTextArea" layoutX="15.0" layoutY="159.0" prefHeight="112.0" prefWidth="200.0" />
+      <TableView fx:id="transactionTableView" layoutY="337.0" prefHeight="200.0" prefWidth="612.0">
+        <columns>
+          <TableColumn fx:id="transactionIdColumn" prefWidth="120.0" text="ID" />
+          <TableColumn fx:id="transactionTypeColumn" prefWidth="120.0" text="Type" />
+            <TableColumn fx:id="amountColumn" prefWidth="120.0" text="Amount" />
+            <TableColumn fx:id="dateColumn" prefWidth="120.0" text="Date" />
+            <TableColumn fx:id="descriptionColumn" prefWidth="131.0" text="Description" />
+        </columns>
+      </TableView>
+      <Button layoutX="316.0" layoutY="237.0" mnemonicParsing="false" onAction="#handleAddTransaction" text="Button" />
+      <Button layoutX="267.0" layoutY="556.0" mnemonicParsing="false" onAction="#handleClear" text="Button" />
+      <Label layoutX="65.0" layoutY="7.0" text="Transaction ID" />
+      <Label layoutX="63.0" layoutY="68.0" text="Transaction Type" />
+      <Label layoutX="311.0" layoutY="6.0" text="Amount" />
+      <Label layoutX="319.0" layoutY="77.0" text="Date" />
+      <Label layoutX="74.0" layoutY="138.0" text="Description" />
+      <Separator layoutX="8.0" layoutY="292.0" prefHeight="1.0" prefWidth="586.0" />
+   </children>
+</AnchorPane>

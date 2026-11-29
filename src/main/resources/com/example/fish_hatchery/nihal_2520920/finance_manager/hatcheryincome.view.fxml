@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="615.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.nihal_2520920.finance_manager_nonuser.HatcheryIncomeController">
+   <children>
+      <TextField fx:id="incomeIdTextField" layoutX="54.0" layoutY="48.0" />
+      <TextField fx:id="incomeSourceTextField" layoutX="266.0" layoutY="48.0" />
+      <TextField fx:id="amountTextField" layoutX="40.0" layoutY="119.0" />
+      <DatePicker fx:id="incomeDatePicker" layoutX="254.0" layoutY="119.0" />
+      <TextArea fx:id="descriptionTextArea" layoutX="22.0" layoutY="172.0" prefHeight="113.0" prefWidth="293.0" />
+      <Button layoutX="402.0" layoutY="218.0" mnemonicParsing="false" onAction="#handleAddIncomeButton" text="Add Income" />
+      <Separator layoutX="5.0" layoutY="308.0" prefHeight="18.0" prefWidth="592.0" />
+      <TableView fx:id="incomeTableView" layoutY="326.0" prefHeight="200.0" prefWidth="603.0">
+        <columns>
+          <TableColumn fx:id="incomeIdColumn" prefWidth="120.0" text="Income ID" />
+          <TableColumn fx:id="incomeSourceColumn" prefWidth="120.0" text="Income Source" />
+            <TableColumn fx:id="amountColumn" prefWidth="120.0" text="Amount" />
+            <TableColumn fx:id="dateColumn" prefWidth="120.0" text="Date" />
+            <TableColumn fx:id="descriptionColumn" prefWidth="120.0" text="Description" />
+        </columns>
+      </TableView>
+      <Label layoutX="95.0" layoutY="26.0" text="Inocme ID" />
+      <Label layoutX="305.0" layoutY="26.0" text="Income Source" />
+      <Label layoutX="101.0" layoutY="94.0" text="Amount" />
+      <Label layoutX="138.0" layoutY="151.0" text="Description" />
+      <Label layoutX="328.0" layoutY="94.0" text="Date" />
+      <Button layoutX="301.0" layoutY="548.0" mnemonicParsing="false" onAction="#handleClearButton" text="Clear" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="700.0" prefWidth="1150.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.nihal_2520920.feed_inventory_controller_nonuser.FeedSupplyRequestController">
+
+    <children>
+
+        <Label layoutX="25.0" layoutY="25.0" text="Search Request" />
+        <TextField fx:id="searchTextField" layoutX="25.0" layoutY="50.0" prefHeight="25.0" prefWidth="220.0" promptText="Search by ID, feed or requester" />
+
+        <Label layoutX="325.0" layoutY="25.0" text="Filter by Status" />
+        <ComboBox fx:id="filterStatusComboBox" layoutX="325.0" layoutY="50.0" onAction="#handleFilter" prefWidth="200.0" />
+
+        <Button layoutX="555.0" layoutY="50.0" onAction="#handleSearch" prefWidth="100.0" text="Search" />
+
+        <Button layoutX="675.0" layoutY="50.0" onAction="#handleReset" prefWidth="100.0" text="Reset" />
+
+        <Label layoutX="25.0" layoutY="115.0" text="Update Request Status" />
+
+        <ComboBox fx:id="statusComboBox" layoutX="25.0" layoutY="140.0" prefWidth="220.0" promptText="Select Status" />
+
+        <Button layoutX="275.0" layoutY="140.0" onAction="#handleUpdateStatus" prefWidth="130.0" text="Update Status" />
+
+        <TableView fx:id="requestTableView" layoutX="25.0" layoutY="210.0" prefHeight="450.0" prefWidth="1080.0">
+
+            <columns>
+
+                <TableColumn fx:id="requestIdColumn" prefWidth="105.0" text="Request ID" />
+
+                <TableColumn fx:id="feedNameColumn" prefWidth="120.0" text="Feed Name" />
+
+                <TableColumn fx:id="requesterNameColumn" prefWidth="120.0" text="Requester" />
+
+                <TableColumn fx:id="requestedQuantityColumn" prefWidth="140.0" text="Requested Quantity" />
+
+                <TableColumn fx:id="unitColumn" prefWidth="65.0" text="Unit" />
+
+                <TableColumn fx:id="requestDateColumn" prefWidth="120.0" text="Request Date" />
+
+                <TableColumn fx:id="priorityColumn" prefWidth="100.0" text="Priority" />
+
+                <TableColumn fx:id="statusColumn" prefWidth="100.0" text="Status" />
+
+                <TableColumn fx:id="remarksColumn" prefWidth="210.0" text="Remarks" />
+
+            </columns>
+
+        </TableView>
+
+    </children>
+</AnchorPane>

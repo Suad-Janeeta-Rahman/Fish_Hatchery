@@ -1,0 +1,84 @@
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="700.0" prefWidth="1100.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.fish_hatchery.nihal_2520920.feed_inventory_controller_nonuser.FeedStockController">
+
+    <children>
+
+        <Label text="Feed ID" layoutX="25.0" layoutY="25.0"/>
+        <TextField fx:id="feedIdTextField"
+                   layoutX="25.0" layoutY="50.0" prefWidth="230.0"/>
+
+        <Label text="Feed Name" layoutX="285.0" layoutY="25.0"/>
+        <TextField fx:id="feedNameTextField"
+                   layoutX="285.0" layoutY="50.0" prefWidth="230.0"/>
+
+        <Label text="Current Quantity" layoutX="545.0" layoutY="25.0"/>
+        <TextField fx:id="currentQuantityTextField"
+                   layoutX="545.0" layoutY="50.0" prefWidth="230.0"/>
+
+        <Label text="Minimum Stock Level" layoutX="805.0" layoutY="25.0"/>
+        <TextField fx:id="minimumStockTextField"
+                   layoutX="805.0" layoutY="50.0" prefWidth="250.0"/>
+
+        <Label text="Unit" layoutX="25.0" layoutY="105.0"/>
+        <ComboBox fx:id="unitComboBox"
+                  layoutX="25.0" layoutY="130.0" prefWidth="230.0"/>
+
+        <Button text="Add Stock"
+                layoutX="545.0" layoutY="130.0"
+                prefWidth="110.0" onAction="#handleAddStock"/>
+
+        <Button text="Update Stock"
+                layoutX="675.0" layoutY="130.0"
+                prefWidth="120.0" onAction="#handleUpdateStock"/>
+
+        <Button text="Clear"
+                layoutX="815.0" layoutY="130.0"
+                prefWidth="100.0" onAction="#handleClear"/>
+
+        <TextField fx:id="searchTextField"
+                   layoutX="25.0" layoutY="210.0"
+                   prefWidth="300.0"
+                   promptText="Search by ID, name or status"/>
+
+        <Button text="Search"
+                layoutX="345.0" layoutY="210.0"
+                prefWidth="100.0" onAction="#handleSearch"/>
+
+        <Button text="Reset"
+                layoutX="465.0" layoutY="210.0"
+                prefWidth="100.0" onAction="#handleReset"/>
+
+        <TableView fx:id="feedStockTableView"
+                   layoutX="25.0" layoutY="270.0"
+                   prefWidth="1030.0" prefHeight="390.0">
+
+            <columns>
+                <TableColumn fx:id="feedIdColumn"
+                             text="Feed ID" prefWidth="130.0"/>
+
+                <TableColumn fx:id="feedNameColumn"
+                             text="Feed Name" prefWidth="190.0"/>
+
+                <TableColumn fx:id="currentQuantityColumn"
+                             text="Current Quantity" prefWidth="160.0"/>
+
+                <TableColumn fx:id="minimumStockColumn"
+                             text="Minimum Stock" prefWidth="160.0"/>
+
+                <TableColumn fx:id="unitColumn"
+                             text="Unit" prefWidth="120.0"/>
+
+                <TableColumn fx:id="statusColumn"
+                             text="Stock Status" prefWidth="220.0"/>
+            </columns>
+
+        </TableView>
+
+    </children>
+</AnchorPane>

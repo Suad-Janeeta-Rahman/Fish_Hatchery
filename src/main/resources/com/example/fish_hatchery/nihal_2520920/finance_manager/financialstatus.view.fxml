@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="700.0" prefWidth="950.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.nihal_2520920.finance_manager_nonuser.FinancialStatusController">
+
+    <children>
+
+        <Label layoutX="35.0" layoutY="30.0" text="Status ID" />
+
+        <TextField fx:id="statusIdTextField" layoutX="150.0" layoutY="25.0" prefWidth="200.0" />
+
+        <Label layoutX="440.0" layoutY="30.0" text="Financial Period" />
+
+        <ComboBox fx:id="financialPeriodComboBox" layoutX="570.0" layoutY="25.0" prefWidth="200.0" />
+
+        <Label layoutX="35.0" layoutY="85.0" text="Total Income" />
+
+        <TextField fx:id="totalIncomeTextField" layoutX="150.0" layoutY="80.0" prefWidth="200.0" />
+
+        <Label layoutX="440.0" layoutY="85.0" text="Total Expenses" />
+
+        <TextField fx:id="totalExpensesTextField" layoutX="570.0" layoutY="80.0" prefWidth="200.0" />
+
+        <Label layoutX="35.0" layoutY="140.0" text="Total Salary" />
+
+        <TextField fx:id="totalSalaryTextField" layoutX="150.0" layoutY="135.0" prefWidth="200.0" />
+
+        <Label layoutX="440.0" layoutY="140.0" text="Net Balance" />
+
+        <TextField fx:id="netBalanceTextField" editable="false" layoutX="570.0" layoutY="135.0" prefWidth="200.0" />
+
+        <Label layoutX="35.0" layoutY="195.0" text="Report Date" />
+
+        <DatePicker fx:id="reportDatePicker" layoutX="150.0" layoutY="190.0" prefWidth="200.0" />
+
+        <Label layoutX="440.0" layoutY="195.0" text="Remarks" />
+
+        <TextArea fx:id="remarksTextArea" layoutX="570.0" layoutY="185.0" prefHeight="65.0" prefWidth="200.0" />
+
+        <Button layoutX="150.0" layoutY="275.0" onAction="#handleCalculateStatus" text="Calculate Status" />
+
+        <Button layoutX="290.0" layoutY="275.0" onAction="#handleAddStatus" text="Add Status" />
+
+        <Button layoutX="390.0" layoutY="275.0" onAction="#handleClear" text="Clear" />
+
+        <TextField fx:id="searchTextField" layoutX="35.0" layoutY="330.0" prefHeight="25.0" prefWidth="184.0" promptText="Search Status ID or Period" />
+
+        <Button layoutX="300.0" layoutY="330.0" onAction="#handleSearch" text="Search" />
+
+        <Button layoutX="380.0" layoutY="330.0" onAction="#handleReset" text="Reset" />
+
+        <TableView fx:id="financialStatusTableView" layoutX="35.0" layoutY="385.0" prefHeight="260.0" prefWidth="880.0">
+
+            <columns>
+
+                <TableColumn fx:id="statusIdColumn" prefWidth="100.0" text="Status ID" />
+
+                <TableColumn fx:id="financialPeriodColumn" prefWidth="100.0" text="Period" />
+
+                <TableColumn fx:id="totalIncomeColumn" prefWidth="120.0" text="Total Income" />
+
+                <TableColumn fx:id="totalExpensesColumn" prefWidth="125.0" text="Total Expenses" />
+
+                <TableColumn fx:id="totalSalaryColumn" prefWidth="115.0" text="Total Salary" />
+
+                <TableColumn fx:id="netBalanceColumn" prefWidth="120.0" text="Net Balance" />
+
+                <TableColumn fx:id="reportDateColumn" prefWidth="150.0" text="Report Date" />
+
+            </columns>
+
+        </TableView>
+
+    </children>
+</AnchorPane>
