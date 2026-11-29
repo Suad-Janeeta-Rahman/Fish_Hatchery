@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="499.0" prefWidth="763.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.ridwan_2412433.aquatic_pathologist_nonuser.DiseaseDiagnosisController">
+   <children>
+      <Label layoutX="331.0" layoutY="6.0" text="Disease Diagnosis">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Label>
+      <Button layoutX="20.0" layoutY="13.0" mnemonicParsing="false" onAction="#backButtonOA" prefHeight="25.0" prefWidth="101.0" text="Back" />
+      <Label layoutX="57.0" layoutY="57.0" text="Diagnosis Id:" />
+      <Label layoutX="277.0" layoutY="57.0" text="Case Id:" />
+      <Label layoutX="492.0" layoutY="57.0" text="Disease Name:" />
+      <Label layoutX="57.0" layoutY="85.0" text="Diagnosis Result:" />
+      <Label layoutX="277.0" layoutY="85.0" text="Diagnosis Date:" />
+      <Label layoutX="492.0" layoutY="85.0" text="LabTest Id:" />
+      <Label layoutX="57.0" layoutY="116.0" text="Remarks:" />
+      <Button layoutX="272.0" layoutY="121.0" mnemonicParsing="false" onAction="#saveDiagnosisButtonOA" prefHeight="36.0" prefWidth="143.0" text="Save Diagnosis" />
+      <Button layoutX="432.0" layoutY="121.0" mnemonicParsing="false" onAction="#updateDiagnosisButtonOA" prefHeight="36.0" prefWidth="143.0" text="Update Diagnosis" />
+      <Line endX="626.0" layoutX="125.0" layoutY="170.0" startX="-113.0" />
+      <TextField fx:id="diagnosisIdTextField" layoutX="128.0" layoutY="53.0" prefHeight="25.0" prefWidth="132.0" />
+      <TextField fx:id="labTestIdTextField" layoutX="559.0" layoutY="81.0" prefHeight="25.0" prefWidth="132.0" />
+      <TextField fx:id="diseaseNameTextField" layoutX="575.0" layoutY="53.0" prefHeight="25.0" prefWidth="132.0" />
+      <TextField fx:id="caseIdTextField" layoutX="325.0" layoutY="53.0" prefHeight="25.0" prefWidth="132.0" />
+      <TextArea fx:id="remarksTextArea" layoutX="108.0" layoutY="116.0" prefHeight="45.0" prefWidth="153.0" />
+      <ComboBox fx:id="diagnosisResultComboBox" layoutX="148.0" layoutY="81.0" prefHeight="25.0" prefWidth="122.0" />
+      <DatePicker fx:id="diagnosisDatePicker" layoutX="362.0" layoutY="81.0" prefHeight="25.0" prefWidth="122.0" />
+      <Label layoutX="31.0" layoutY="185.0" text="Diagnosis Result:" />
+      <ComboBox fx:id="filterResultComboBox" layoutX="122.0" layoutY="181.0" prefHeight="25.0" prefWidth="122.0" />
+      <Button layoutX="291.0" layoutY="176.0" mnemonicParsing="false" onAction="#filterButtonOA" prefHeight="36.0" prefWidth="143.0" text="Filter" />
+      <Button layoutX="533.0" layoutY="176.0" mnemonicParsing="false" onAction="#refreshButtonOA" prefHeight="36.0" prefWidth="143.0" text="Refresh" />
+      <TableView fx:id="diagnosisTableView" layoutX="5.0" layoutY="236.0" prefHeight="254.0" prefWidth="755.0">
+        <columns>
+          <TableColumn fx:id="diagnosisIdCol" prefWidth="107.0" text="Diagnosis ID" />
+          <TableColumn fx:id="caseIdCol" prefWidth="105.0" text="Case ID" />
+            <TableColumn fx:id="diseaseNameCol" prefWidth="103.0" text="Disease" />
+            <TableColumn fx:id="resultCol" prefWidth="98.0" text="Result" />
+            <TableColumn fx:id="diagnosisDateCol" prefWidth="106.0" text="Date" />
+            <TableColumn fx:id="labTestIdCol" prefWidth="117.0" text="Lab Test ID" />
+            <TableColumn fx:id="remarksCol" prefWidth="118.0" text="Remarks" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>
