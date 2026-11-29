@@ -1,4 +1,4 @@
-package com.example.fish_hatchery.sayma_2531636.user.Incubation_Technician;
+package com.example.fish_hatchery.sayma_2531636.non_user;
 
 public class HatchSuccessRecord {
     private String batchId ;
@@ -31,5 +31,17 @@ public class HatchSuccessRecord {
 
     public void setHatchSuccessRatio(double hatchSuccessRatio) {
         this.hatchSuccessRatio = hatchSuccessRatio;
+    }
+
+    public void setBatchId(String batchId) {
+        this.batchId = batchId;
+    }
+
+    public void setHatchCount(int hatchCount) {
+        this.hatchCount = hatchCount;
+    }
+
+    public void setTotalEggs(int totalEggs) {
+        this.totalEggs = totalEggs;
     }
 }

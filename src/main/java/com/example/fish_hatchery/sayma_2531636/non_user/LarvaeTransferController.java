@@ -1,10 +1,11 @@
-package com.example.fish_hatchery.sayma_2531636.user.Incubation_Technician;
+package com.example.fish_hatchery.sayma_2531636.non_user;
 
 import javafx.event.ActionEvent;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
 
 import java.time.LocalDate;
+import java.util.ArrayList;
 
 public class LarvaeTransferController
 {
@@ -37,8 +38,12 @@ public class LarvaeTransferController
     @javafx.fxml.FXML
     private TableColumn<LarvaeTransfer, Integer> remainingLarvaeTableColumn;
 
+    private ArrayList<LarvaeTransfer> larvaeTransfers = new ArrayList<>() ;
+
     @javafx.fxml.FXML
     public void initialize() {
+        transferDateDatePicker.setValue(LocalDate.now());
+
         batchIdComboBox.getItems().addAll("BATCH-1","BATCH-02", "BATCH-03", "BATCh-04") ;
         destinationTankComboBox.getItems().addAll("lT-001","LT-002", "LT-003", "LT-004") ;
 
@@ -53,6 +58,7 @@ public class LarvaeTransferController
 
     @javafx.fxml.FXML
     public void saveTransferButtonOA(ActionEvent actionEvent) {
+        System.out.println("Save Button Clicked.");
     }
 
     @javafx.fxml.FXML
@@ -64,6 +70,6 @@ public class LarvaeTransferController
 
         transferDateDatePicker.setValue(null);
 
-        larvaeTransferFormLabel.setText("");
+        messageLabel.setText("");
     }
 }
