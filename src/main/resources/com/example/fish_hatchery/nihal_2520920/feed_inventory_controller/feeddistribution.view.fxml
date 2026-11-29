@@ -1,0 +1,105 @@
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="750.0" prefWidth="1150.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.fish_hatchery.nihal_2520920.feed_inventory_controller_nonuser.FeedDistributionController">
+
+    <children>
+
+        <Label text="Distribution ID" layoutX="25.0" layoutY="25.0"/>
+        <TextField fx:id="distributionIdTextField"
+                   layoutX="25.0" layoutY="50.0" prefWidth="240.0"/>
+
+        <Label text="Feed Name" layoutX="295.0" layoutY="25.0"/>
+        <TextField fx:id="feedNameTextField"
+                   layoutX="295.0" layoutY="50.0" prefWidth="240.0"/>
+
+        <Label text="Recipient Name" layoutX="565.0" layoutY="25.0"/>
+        <TextField fx:id="recipientNameTextField"
+                   layoutX="565.0" layoutY="50.0" prefWidth="240.0"/>
+
+        <Label text="Quantity" layoutX="835.0" layoutY="25.0"/>
+        <TextField fx:id="quantityTextField"
+                   layoutX="835.0" layoutY="50.0" prefWidth="270.0"/>
+
+        <Label text="Unit" layoutX="25.0" layoutY="105.0"/>
+        <ComboBox fx:id="unitComboBox"
+                  layoutX="25.0" layoutY="130.0" prefWidth="240.0"/>
+
+        <Label text="Distribution Date" layoutX="295.0" layoutY="105.0"/>
+        <DatePicker fx:id="distributionDatePicker"
+                    layoutX="295.0" layoutY="130.0" prefWidth="240.0"/>
+
+        <Label text="Purpose" layoutX="565.0" layoutY="105.0"/>
+        <ComboBox fx:id="purposeComboBox"
+                  layoutX="565.0" layoutY="130.0" prefWidth="240.0"/>
+
+        <Label text="Remarks" layoutX="25.0" layoutY="185.0"/>
+        <TextArea fx:id="remarksTextArea"
+                  layoutX="25.0" layoutY="210.0"
+                  prefWidth="510.0" prefHeight="75.0"
+                  promptText="Enter remarks"/>
+
+        <Button text="Add Distribution"
+                layoutX="835.0" layoutY="225.0"
+                prefWidth="135.0"
+                onAction="#handleAddDistribution"/>
+
+        <Button text="Clear"
+                layoutX="990.0" layoutY="225.0"
+                prefWidth="100.0"
+                onAction="#handleClear"/>
+
+        <TextField fx:id="searchTextField"
+                   layoutX="25.0" layoutY="325.0"
+                   prefWidth="300.0"
+                   promptText="Search by ID, feed, recipient or purpose"/>
+
+        <Button text="Search"
+                layoutX="345.0" layoutY="325.0"
+                prefWidth="100.0"
+                onAction="#handleSearch"/>
+
+        <Button text="Reset"
+                layoutX="465.0" layoutY="325.0"
+                prefWidth="100.0"
+                onAction="#handleReset"/>
+
+        <TableView fx:id="distributionTableView"
+                   layoutX="25.0" layoutY="380.0"
+                   prefWidth="1080.0" prefHeight="330.0">
+
+            <columns>
+
+                <TableColumn fx:id="distributionIdColumn"
+                             text="Distribution ID" prefWidth="120.0"/>
+
+                <TableColumn fx:id="feedNameColumn"
+                             text="Feed Name" prefWidth="130.0"/>
+
+                <TableColumn fx:id="recipientNameColumn"
+                             text="Recipient Name" prefWidth="140.0"/>
+
+                <TableColumn fx:id="quantityColumn"
+                             text="Quantity" prefWidth="90.0"/>
+
+                <TableColumn fx:id="unitColumn"
+                             text="Unit" prefWidth="65.0"/>
+
+                <TableColumn fx:id="distributionDateColumn"
+                             text="Distribution Date" prefWidth="140.0"/>
+
+                <TableColumn fx:id="purposeColumn"
+                             text="Purpose" prefWidth="130.0"/>
+
+                <TableColumn fx:id="remarksColumn"
+                             text="Remarks" prefWidth="250.0"/>
+
+            </columns>
+        </TableView>
+
+    </children>
+</AnchorPane>

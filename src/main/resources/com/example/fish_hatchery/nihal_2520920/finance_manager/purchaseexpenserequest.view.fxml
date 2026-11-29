@@ -5,7 +5,7 @@
 <AnchorPane prefHeight="650.0" prefWidth="1000.0"
             xmlns="http://javafx.com/javafx/21"
             xmlns:fx="http://javafx.com/fxml/1"
-            fx:controller="com.example.fish_hatchery.nihal_2520920.user.finance_manager.PurchaseExpenseRequestController">
+            fx:controller="com.example.fish_hatchery.nihal_2520920.finance_manager_nonuser.PurchaseExpenseRequestController">
 
     <children>
 

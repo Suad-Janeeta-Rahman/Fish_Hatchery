@@ -1,0 +1,75 @@
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="720.0" prefWidth="1100.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.fish_hatchery.nihal_2520920.feed_inventory_controller_nonuser.ReceivedFeedSupplyController">
+
+    <children>
+
+        <Label text="Supply ID" layoutX="25.0" layoutY="25.0"/>
+        <TextField fx:id="supplyIdTextField" layoutX="25.0" layoutY="50.0" prefWidth="230.0"/>
+
+        <Label text="Feed Name" layoutX="285.0" layoutY="25.0"/>
+        <TextField fx:id="feedNameTextField" layoutX="285.0" layoutY="50.0" prefWidth="230.0"/>
+
+        <Label text="Supplier Name" layoutX="545.0" layoutY="25.0"/>
+        <TextField fx:id="supplierNameTextField" layoutX="545.0" layoutY="50.0" prefWidth="230.0"/>
+
+        <Label text="Quantity" layoutX="805.0" layoutY="25.0"/>
+        <TextField fx:id="quantityTextField" layoutX="805.0" layoutY="50.0" prefWidth="250.0"/>
+
+        <Label text="Unit" layoutX="25.0" layoutY="105.0"/>
+        <ComboBox fx:id="unitComboBox" layoutX="25.0" layoutY="130.0" prefWidth="230.0"/>
+
+        <Label text="Unit Price" layoutX="285.0" layoutY="105.0"/>
+        <TextField fx:id="unitPriceTextField" layoutX="285.0" layoutY="130.0" prefWidth="230.0"/>
+
+        <Label text="Received Date" layoutX="545.0" layoutY="105.0"/>
+        <DatePicker fx:id="receivedDatePicker" layoutX="545.0" layoutY="130.0" prefWidth="230.0"/>
+
+        <Label text="Expiry Date" layoutX="805.0" layoutY="105.0"/>
+        <DatePicker fx:id="expiryDatePicker" layoutX="805.0" layoutY="130.0" prefWidth="250.0"/>
+
+        <Label text="Remarks" layoutX="25.0" layoutY="185.0"/>
+        <TextArea fx:id="remarksTextArea" layoutX="25.0" layoutY="210.0"
+                  prefWidth="490.0" prefHeight="75.0"
+                  promptText="Enter remarks"/>
+
+        <Button text="Clear" layoutX="805.0" layoutY="225.0"
+                prefWidth="100.0" onAction="#handleClear"/>
+
+        <Button text="Add Supply" layoutX="925.0" layoutY="225.0"
+                prefWidth="130.0" onAction="#handleAddSupply"/>
+
+        <TextField fx:id="searchTextField" layoutX="25.0" layoutY="325.0"
+                   prefWidth="300.0" promptText="Search by ID, feed or supplier"/>
+
+        <Button text="Search" layoutX="345.0" layoutY="325.0"
+                prefWidth="100.0" onAction="#handleSearch"/>
+
+        <Button text="Reset" layoutX="465.0" layoutY="325.0"
+                prefWidth="100.0" onAction="#handleReset"/>
+
+        <TableView fx:id="supplyTableView"
+                   layoutX="25.0" layoutY="375.0"
+                   prefWidth="1030.0" prefHeight="300.0">
+
+            <columns>
+                <TableColumn fx:id="supplyIdColumn" text="Supply ID" prefWidth="100.0"/>
+                <TableColumn fx:id="feedNameColumn" text="Feed Name" prefWidth="120.0"/>
+                <TableColumn fx:id="supplierNameColumn" text="Supplier Name" prefWidth="130.0"/>
+                <TableColumn fx:id="quantityColumn" text="Quantity" prefWidth="85.0"/>
+                <TableColumn fx:id="unitColumn" text="Unit" prefWidth="65.0"/>
+                <TableColumn fx:id="unitPriceColumn" text="Unit Price" prefWidth="100.0"/>
+                <TableColumn fx:id="totalCostColumn" text="Total Cost" prefWidth="100.0"/>
+                <TableColumn fx:id="receivedDateColumn" text="Received Date" prefWidth="115.0"/>
+                <TableColumn fx:id="expiryDateColumn" text="Expiry Date" prefWidth="115.0"/>
+            </columns>
+
+        </TableView>
+
+    </children>
+</AnchorPane>
