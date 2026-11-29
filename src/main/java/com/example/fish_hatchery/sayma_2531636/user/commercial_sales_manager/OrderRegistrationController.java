@@ -4,6 +4,9 @@ import javafx.event.ActionEvent;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
 
+import java.time.LocalDate;
+import java.util.ArrayList;
+
 public class OrderRegistrationController
 {
     @javafx.fxml.FXML
@@ -35,8 +38,15 @@ public class OrderRegistrationController
     @javafx.fxml.FXML
     private TableColumn<CustomerOrder, String> productTableColumn;
 
+    private ArrayList<CustomerOrder> OrderList = new ArrayList<>();;
+    @javafx.fxml.FXML
+    private TextField orderIdTextField;
+
+
     @javafx.fxml.FXML
     public void initialize() {
+        orderDateDatePicker.setValue(LocalDate.now());
+
         customerIdComboBox.getItems().addAll("C001", "C002", "C003", "C004");
         productSpeciesComboBox.getItems().addAll("Rui", "Katla", "Hilsa", "Carp") ;
         productSizeComboBox.getItems().addAll("Small", "Medium", "Large") ;
@@ -55,6 +65,15 @@ public class OrderRegistrationController
     @javafx.fxml.FXML
     public void clearButtonOA(ActionEvent actionEvent) {
         quantityTextField.clear() ;
+        orderIdTextField.clear() ;
+
+        customerIdComboBox.setValue(null);
+        productSizeComboBox.setValue(null);
+        productSizeComboBox.setValue(null) ;
+
+        orderDateDatePicker.setValue(null);
+
+        messageLabel.setText("");
 
 
     }

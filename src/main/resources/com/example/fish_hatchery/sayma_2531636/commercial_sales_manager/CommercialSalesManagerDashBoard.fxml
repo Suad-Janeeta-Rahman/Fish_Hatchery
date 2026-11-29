@@ -42,7 +42,7 @@
             <Font size="14.0" />
          </font>
       </Button>
-      <Button layoutX="72.0" layoutY="296.0" mnemonicParsing="false" onAction="#customerSalesRecordManagementByttonOA" text="Customer Sales Record Management">
+      <Button layoutX="72.0" layoutY="296.0" mnemonicParsing="false" onAction="#customerSalesRecordManagementButtonOA" text="Customer Sales Record Management">
          <font>
             <Font size="14.0" />
          </font>
@@ -52,6 +52,5 @@
             <Font size="14.0" />
          </font>
       </Button>
-      <Button layoutX="294.0" layoutY="356.0" mnemonicParsing="false" onAction="#logOutButtonOA" text="Log out" />
    </children>
 </AnchorPane>

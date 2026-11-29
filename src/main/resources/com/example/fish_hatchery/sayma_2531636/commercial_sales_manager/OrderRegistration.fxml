@@ -29,7 +29,7 @@
       <Text layoutX="31.0" layoutY="156.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Order Date :" />
       <Button layoutX="409.0" layoutY="138.0" mnemonicParsing="false" onAction="#submitOrderButtonOA" text="Submit Order" />
       <Button layoutX="509.0" layoutY="139.0" mnemonicParsing="false" onAction="#clearButtonOA" text="Clear" />
-      <Label fx:id="messageLabel" layoutX="483.0" layoutY="174.0" text="Message" />
+      <Label fx:id="messageLabel" layoutX="413.0" layoutY="176.0" text="Message" />
       <Label fx:id="orderListLabel" layoutX="31.0" layoutY="204.0" text="Order List">
          <font>
             <Font size="18.0" />
@@ -45,5 +45,7 @@
         </columns>
       </TableView>
       <DatePicker fx:id="orderDateDatePicker" layoutX="112.0" layoutY="138.0" prefHeight="26.0" prefWidth="159.0" />
+      <Text layoutX="31.0" layoutY="189.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Order ID :" />
+      <TextField fx:id="orderIdTextField" layoutX="88.0" layoutY="172.0" />
    </children>
 </AnchorPane>

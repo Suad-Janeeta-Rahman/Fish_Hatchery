@@ -10,5 +10,4 @@ module com.example.fish_hatchery {
     opens com.example.fish_hatchery.sayma_2531636.user.commercial_sales_manager
             to javafx.fxml, javafx.base;
     exports com.example.fish_hatchery;
-    opens com.example.fish_hatchery.sayma_2531636.non_user to javafx.base, javafx.fxml;
 }

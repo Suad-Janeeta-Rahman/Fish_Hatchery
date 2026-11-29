@@ -5,7 +5,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="423.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.sayma_2531636.non_user.IncubationDashBoardController">
+<AnchorPane prefHeight="423.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.sayma_2531636.user.Incubation_Technician.IncubationDashBoardController">
    <children>
       <Label fx:id="incubationTechnicianDashboardLabel" layoutX="70.0" layoutY="21.0" text="INCUBATION TECHNICIAN DASHBOARD">
          <font>
@@ -52,6 +52,5 @@
             <Font size="14.0" />
          </font>
       </Button>
-      <Button layoutX="254.0" layoutY="338.0" mnemonicParsing="false" onAction="#logOutButtonOA" text="Log out" />
    </children>
 </AnchorPane>
