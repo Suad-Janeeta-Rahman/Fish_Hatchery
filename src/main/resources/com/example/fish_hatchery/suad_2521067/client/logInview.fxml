@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="598.0" prefWidth="877.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.suad_2521067.client_non_user.LogInviewController">
+   <children>
+      <TextField fx:id="enterIdTextField" layoutX="387.0" layoutY="146.0" prefHeight="62.0" prefWidth="290.0" />
+      <TextField fx:id="enterPasswordTextField" layoutX="387.0" layoutY="247.0" prefHeight="62.0" prefWidth="290.0" />
+      <Label fx:id="clientLogInLabel" layoutX="332.0" layoutY="47.0" text="CLIENT LOGIN">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="enterPasswordLabel" layoutX="220.0" layoutY="290.0" text="Enter Password:">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="enterIdLabel" layoutX="220.0" layoutY="177.0" text="Enter ID:">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Button layoutX="302.0" layoutY="465.0" mnemonicParsing="false" onAction="#logInMouseClick" prefHeight="35.0" prefWidth="170.0" text="Log In">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+
+<AnchorPane prefHeight="653.0" prefWidth="895.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.nihal_2520920.finance_manager_nonuser.BudgetSpendingController">
+
+    <children>
+
+        <GridPane hgap="20.0" layoutX="30.0" layoutY="135.0" prefWidth="940.0" vgap="10.0">
+
+            <columnConstraints>
+                <ColumnConstraints percentWidth="33.33" />
+                <ColumnConstraints percentWidth="33.33" />
+                <ColumnConstraints percentWidth="33.34" />
+            </columnConstraints>
+
+            <Label text=" " GridPane.columnIndex="2" GridPane.rowIndex="2" />
+         <rowConstraints>
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+         </rowConstraints>
+
+        </GridPane>
+
+        <!-- Form Buttons -->
+        <HBox alignment="CENTER_RIGHT" layoutX="30.0" layoutY="285.0" prefWidth="940.0" spacing="12.0" />
+
+        <Separator layoutY="208.0" prefHeight="25.0" prefWidth="970.0" />
+
+        <GridPane hgap="20.0" layoutX="30.0" layoutY="385.0" prefWidth="940.0" vgap="10.0">
+
+            <columnConstraints>
+                <ColumnConstraints percentWidth="40.0" />
+                <ColumnConstraints percentWidth="30.0" />
+                <ColumnConstraints percentWidth="30.0" />
+            </columnConstraints>
+         <rowConstraints>
+            <RowConstraints />
+            <RowConstraints />
+         </rowConstraints>
+
+        </GridPane>
+
+        <!-- Filter Buttons -->
+        <HBox alignment="CENTER_RIGHT" layoutX="30.0" layoutY="475.0" prefWidth="940.0" spacing="12.0" />
+
+        <TableView fx:id="budgetTableView" layoutX="4.0" layoutY="359.0" prefHeight="265.0" prefWidth="964.0" AnchorPane.bottomAnchor="29.0">
+
+            <columns>
+
+                <TableColumn fx:id="budgetIdColumn" prefWidth="115.0" text="Budget ID" />
+
+                <TableColumn fx:id="categoryColumn" prefWidth="140.0" text="Category" />
+
+                <TableColumn fx:id="budgetAmountColumn" prefWidth="145.0" text="Budget Amount" />
+
+                <TableColumn fx:id="amountSpentColumn" prefWidth="145.0" text="Amount Spent" />
+
+                <TableColumn fx:id="monthColumn" prefWidth="110.0" text="Month" />
+
+                <TableColumn fx:id="remainingBudgetColumn" prefWidth="283.0" text="Remaining Budget" />
+
+            </columns>
+
+            <placeholder>
+                <Label text="No budget records available" />
+            </placeholder>
+
+        </TableView>
+
+         <TextField fx:id="budgetIdTextField" layoutX="75.0" layoutY="70.0" prefHeight="35.0" promptText="Enter Budget ID" />
+
+         <ComboBox fx:id="categoryComboBox" layoutX="366.0" layoutY="70.0" maxWidth="Infinity" prefHeight="35.0" promptText="Select Category" />
+
+         <TextField fx:id="budgetAmountTextField" layoutX="608.0" layoutY="73.0" prefHeight="35.0" promptText="Enter Budget Amount" />
+
+         <Label layoutX="112.0" layoutY="52.0" text="Budget ID" />
+
+         <Label layoutX="405.0" layoutY="52.0" text="Category" />
+
+         <Label layoutX="637.0" layoutY="53.0" text="Budget Amount" />
+
+         <Label layoutX="116.0" layoutY="123.0" text="Amount Spent" />
+
+            <TextField fx:id="amountSpentTextField" layoutX="80.0" layoutY="145.0" prefHeight="35.0" promptText="Enter Amount Spent" />
+
+         <ComboBox fx:id="monthComboBox" layoutX="372.0" layoutY="145.0" maxWidth="Infinity" prefHeight="35.0" promptText="Select Month" />
+
+         <Label layoutX="438.0" layoutY="123.0" text="Month" />
+
+         <Button layoutX="633.0" layoutY="162.0" onAction="#handleClear" prefWidth="100.0" text="Clear" />
+
+         <Button layoutX="785.0" layoutY="161.0" onAction="#handleAddBudget" prefWidth="120.0" text="Add Budget" />
+
+         <Label layoutX="44.0" layoutY="239.0" text="Search Budget" />
+
+         <TextField fx:id="searchTextField" layoutX="8.0" layoutY="256.0" prefHeight="35.0" promptText="Search by Budget ID or Category" />
+
+         <Label layoutX="281.0" layoutY="237.0" text="Filter by Category" />
+
+         <ComboBox fx:id="filterCategoryComboBox" layoutX="271.0" layoutY="256.0" maxWidth="Infinity" prefHeight="35.0" promptText="All Categories" />
+
+         <Label layoutX="602.0" layoutY="239.0" text="Filter by Month" />
+
+         <ComboBox fx:id="filterMonthComboBox" layoutX="587.0" layoutY="256.0" maxWidth="Infinity" prefHeight="35.0" promptText="All Months" />
+
+         <Button layoutX="448.0" layoutY="317.0" onAction="#handleReset" prefWidth="100.0" text="Reset" />
+
+         <Button layoutX="696.0" layoutY="310.0" onAction="#handleSearch" prefWidth="100.0" text="Search" />
+
+    </children>
+
+</AnchorPane>

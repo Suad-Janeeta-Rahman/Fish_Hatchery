@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="599.0" prefWidth="597.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.nihal_2520920.finance_manager_nonuser.OperationalExpenseController">
+   <children>
+      <TextField fx:id="expenseIdTextField" layoutX="23.0" layoutY="24.0" />
+      <ComboBox fx:id="expenseCategoryComboBox" layoutX="23.0" layoutY="76.0" prefWidth="150.0" />
+      <TextField fx:id="amountTextField" layoutX="301.0" layoutY="24.0" />
+      <DatePicker fx:id="expenseDatePicker" layoutX="290.0" layoutY="77.0" />
+      <TextArea fx:id="descriptionTextArea" layoutX="14.0" layoutY="132.0" prefHeight="104.0" prefWidth="200.0" />
+      <TableView fx:id="expenseTableView" layoutX="2.0" layoutY="309.0" prefHeight="200.0" prefWidth="594.0">
+        <columns>
+          <TableColumn fx:id="expenseIdColumn" prefWidth="120.0" text="Expense ID" />
+          <TableColumn fx:id="expenseCategoryColumn" prefWidth="120.0" text="Category" />
+            <TableColumn fx:id="amountColumn" prefWidth="120.0" text="Amount" />
+            <TableColumn fx:id="dateColumn" prefWidth="120.0" text="Date" />
+            <TableColumn fx:id="descriptionColumn" prefWidth="120.0" text="Description" />
+        </columns>
+      </TableView>
+      <Button layoutX="321.0" layoutY="211.0" mnemonicParsing="false" onAction="#handleAddExpenseButton" text="Add Expense" />
+      <Button layoutX="293.0" layoutY="532.0" mnemonicParsing="false" onAction="#handleClearButton" text="Clear" />
+      <Label layoutX="68.0" layoutY="6.0" text="Expense ID" />
+      <Label layoutX="357.0" layoutY="6.0" text="Amount" />
+      <Label layoutX="363.0" layoutY="56.0" text="Date" />
+      <Label layoutX="55.0" layoutY="56.0" text="Expense Category" />
+      <Label layoutX="81.0" layoutY="111.0" text="Description" />
+      <Separator layoutX="3.0" layoutY="260.0" prefHeight="0.0" prefWidth="594.0" />
+   </children>
+</AnchorPane>

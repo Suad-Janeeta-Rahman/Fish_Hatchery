@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="423.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.sayma_2531636.user.Incubation_Technician.IncubationDashBoardController">
+   <children>
+      <Label fx:id="incubationTechnicianDashboardLabel" layoutX="70.0" layoutY="21.0" text="INCUBATION TECHNICIAN DASHBOARD">
+         <font>
+            <Font name="Arial Bold" size="24.0" />
+         </font>
+      </Label>
+      <Button layoutX="82.0" layoutY="107.0" mnemonicParsing="false" onAction="#eggBatchRegistrationButtonOA" text="Egg Batch Registration">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="315.0" layoutY="107.0" mnemonicParsing="false" text="Incubation Jar Asignment">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="82.0" layoutY="166.0" mnemonicParsing="false" onAction="#temperatureMonitoringButtonOA" text="Temperature Monitoring ">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="315.0" layoutY="166.0" mnemonicParsing="false" onAction="#dissolvedOxygenLevelCheckButtonOA" text="Dissolved Oxygen Level Check ">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="82.0" layoutY="223.0" mnemonicParsing="false" onAction="#DailyEggMortalityButtonOA" text="Daily Egg Mortality Count ">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="310.0" layoutY="223.0" mnemonicParsing="false" onAction="#hatchSuccessRationCalculation" text="Hatch Success Ratio Calculation ">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="82.0" layoutY="290.0" mnemonicParsing="false" onAction="#hatchedLarvaeTransfer" text="Hatched Larvae Transfer ">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="310.0" layoutY="290.0" mnemonicParsing="false" onAction="#dailyOrWeeklyReportGenerationButtonOA" text="Daily / Weekly Report Generation">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

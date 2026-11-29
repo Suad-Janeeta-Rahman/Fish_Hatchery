@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="510.0" prefWidth="698.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.sayma_2531636.user.Incubation_Technician.ReportGenerationController">
+   <children>
+      <Label fx:id="incubationPerformanceReportLabel" layoutX="120.0" layoutY="33.0" text="INCUBATION PERFORMANCE REPORT">
+         <font>
+            <Font name="Arial Bold" size="24.0" />
+         </font>
+      </Label>
+      <Text layoutX="23.0" layoutY="110.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Report Type :" />
+      <ComboBox fx:id="reportTypeComboBox" layoutX="99.0" layoutY="93.0" prefWidth="150.0" promptText="Select Report Type " />
+      <Text layoutX="23.0" layoutY="146.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Start Date :" />
+      <DatePicker fx:id="startDateDatePicker" layoutX="87.0" layoutY="129.0" />
+      <Text layoutX="23.0" layoutY="180.0" strokeType="OUTSIDE" strokeWidth="0.0" text="End Date :" />
+      <DatePicker fx:id="endDateDatePicker" layoutX="89.0" layoutY="163.0" prefHeight="26.0" prefWidth="161.0" />
+      <Button layoutX="346.0" layoutY="163.0" mnemonicParsing="false" onAction="#generateReportButtonOA" text="Generate Report" />
+      <Button layoutX="461.0" layoutY="162.0" mnemonicParsing="false" onAction="#clearButtonOA" text="Clear" />
+      <Label fx:id="messageLabel" layoutX="437.0" layoutY="200.0" text="Message" />
+      <Label fx:id="incubationPerformanceSummaryLabel" layoutX="23.0" layoutY="226.0" text="Incubation Performance Summary ">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="23.0" layoutY="284.0" />
+      <TableView fx:id="tableViewId" layoutX="23.0" layoutY="274.0" prefHeight="222.0" prefWidth="662.0">
+        <columns>
+          <TableColumn fx:id="batchRegistrationTableColumn" prefWidth="112.79999160766602" text="Batch Registration" />
+          <TableColumn fx:id="avgTemperatureTableColumn" prefWidth="103.20001220703125" text="Avg Temperature" />
+            <TableColumn fx:id="avgOxygenLevelTableColumn" prefWidth="112.79997253417969" text="Avg Oxygen Level" />
+            <TableColumn fx:id="totalMortalityTableColumn" prefWidth="104.800048828125" text="Total Mortality" />
+            <TableColumn fx:id="hatchSuccessRatio" prefWidth="124.0" text="Hatch Success Ratio" />
+            <TableColumn fx:id="larvaeTrasferTableColumn" prefWidth="113.59991455078125" text="Larvae Transfer" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

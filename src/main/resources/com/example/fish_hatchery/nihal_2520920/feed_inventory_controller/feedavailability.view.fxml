@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="600.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.nihal_2520920.feed_inventory_controller_nonuser.FeedAvailabilityController">
+
+    <children>
+
+        <Label layoutX="40.0" layoutY="35.0" text="Feed ID" />
+        <TextField fx:id="feedIdTextField" layoutX="160.0" layoutY="30.0" prefWidth="200.0" />
+
+        <Label layoutX="450.0" layoutY="35.0" text="Feed Name" />
+        <TextField fx:id="feedNameTextField" layoutX="570.0" layoutY="30.0" prefWidth="200.0" />
+
+        <Label layoutX="40.0" layoutY="90.0" text="Available Quantity" />
+        <TextField fx:id="availableQuantityTextField" layoutX="160.0" layoutY="85.0" prefWidth="200.0" />
+
+        <Label layoutX="450.0" layoutY="90.0" text="Minimum Stock" />
+        <TextField fx:id="minimumStockTextField" layoutX="570.0" layoutY="85.0" prefWidth="200.0" />
+
+        <Label layoutX="40.0" layoutY="145.0" text="Unit" />
+        <ComboBox fx:id="unitComboBox" layoutX="160.0" layoutY="140.0" prefWidth="200.0" />
+
+        <Button layoutX="160.0" layoutY="195.0" onAction="#handleAddFeed" text="Add Feed" />
+
+        <Button layoutX="260.0" layoutY="195.0" onAction="#handleUpdateAvailability" text="Update Availability" />
+
+        <Button layoutX="450.0" layoutY="195.0" onAction="#handleClear" text="Clear" />
+
+        <TextField fx:id="searchTextField" layoutX="40.0" layoutY="255.0" prefHeight="25.0" prefWidth="184.0" promptText="Search Feed ID, Name or Status" />
+
+        <Button layoutX="261.0" layoutY="255.0" onAction="#handleSearch" text="Search" />
+
+        <Button layoutX="390.0" layoutY="255.0" onAction="#handleReset" text="Reset" />
+
+        <TableView fx:id="availabilityTableView" layoutX="40.0" layoutY="305.0" onMouseClicked="#handleTableSelection" prefHeight="250.0" prefWidth="820.0">
+
+            <columns>
+                <TableColumn fx:id="feedIdColumn" prefWidth="110.0" text="Feed ID" />
+
+                <TableColumn fx:id="feedNameColumn" prefWidth="145.0" text="Feed Name" />
+
+                <TableColumn fx:id="availableQuantityColumn" prefWidth="145.0" text="Available Quantity" />
+
+                <TableColumn fx:id="minimumStockColumn" prefWidth="125.0" text="Minimum Stock" />
+
+                <TableColumn fx:id="unitColumn" prefWidth="85.0" text="Unit" />
+
+                <TableColumn fx:id="availabilityStatusColumn" prefWidth="190.0" text="Availability Status" />
+            </columns>
+        </TableView>
+
+    </children>
+</AnchorPane>

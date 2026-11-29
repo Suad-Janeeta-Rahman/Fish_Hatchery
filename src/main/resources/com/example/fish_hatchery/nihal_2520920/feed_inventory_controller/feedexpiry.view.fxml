@@ -1,0 +1,147 @@
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="720.0" prefWidth="1050.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.fish_hatchery.nihal_2520920.feed_inventory_controller_nonuser.FeedExpiryController">
+
+    <children>
+
+        <Label layoutX="30.0" layoutY="25.0"
+               text="Search Feed" />
+
+        <TextField fx:id="searchTextField"
+                   layoutX="30.0" layoutY="50.0"
+                   prefWidth="350.0"
+                   promptText="Search by Feed ID, Name or Type" />
+
+        <Label layoutX="410.0" layoutY="25.0"
+               text="Filter Expiry Status" />
+
+        <ComboBox fx:id="filterStatusComboBox"
+                  layoutX="410.0" layoutY="50.0"
+                  prefWidth="190.0"
+                  onAction="#handleFilter" />
+
+        <Button layoutX="750.0" layoutY="50.0"
+                mnemonicParsing="false"
+                onAction="#handleSearch"
+                prefWidth="100.0"
+                text="Search" />
+
+        <Button layoutX="870.0" layoutY="50.0"
+                mnemonicParsing="false"
+                onAction="#handleReset"
+                prefWidth="100.0"
+                text="Reset" />
+
+        <Label layoutX="30.0" layoutY="115.0"
+               text="Feed ID" />
+
+        <TextField fx:id="feedIdTextField"
+                   layoutX="30.0" layoutY="140.0"
+                   prefWidth="280.0"
+                   promptText="Enter Feed ID" />
+
+        <Label layoutX="350.0" layoutY="115.0"
+               text="Feed Name" />
+
+        <TextField fx:id="feedNameTextField"
+                   layoutX="350.0" layoutY="140.0"
+                   prefWidth="280.0"
+                   promptText="Enter Feed Name" />
+
+        <Label layoutX="670.0" layoutY="115.0"
+               text="Feed Type" />
+
+        <ComboBox fx:id="feedTypeComboBox"
+                  layoutX="670.0" layoutY="140.0"
+                  prefWidth="300.0"
+                  promptText="Select Feed Type" />
+
+        <Label layoutX="30.0" layoutY="195.0"
+               text="Quantity" />
+
+        <TextField fx:id="quantityTextField"
+                   layoutX="30.0" layoutY="220.0"
+                   prefWidth="280.0"
+                   promptText="Enter Quantity" />
+
+        <Label layoutX="350.0" layoutY="195.0"
+               text="Expiry Date" />
+
+        <DatePicker fx:id="expiryDatePicker"
+                    layoutX="350.0" layoutY="220.0"
+                    prefWidth="280.0"
+                    promptText="Select Expiry Date" />
+
+        <Label layoutX="670.0" layoutY="195.0"
+               text="Expiry Status" />
+
+        <ComboBox fx:id="expiryStatusComboBox"
+                  layoutX="670.0" layoutY="220.0"
+                  prefWidth="300.0"
+                  promptText="Select Status" />
+
+        <Label layoutX="30.0" layoutY="275.0"
+               text="Remarks" />
+
+        <TextArea fx:id="remarksTextArea"
+                  layoutX="30.0" layoutY="300.0"
+                  prefWidth="940.0"
+                  prefHeight="65.0"
+                  promptText="Enter remarks" />
+
+        <Button layoutX="30.0" layoutY="385.0"
+                mnemonicParsing="false"
+                onAction="#handleAddFeed"
+                prefWidth="130.0"
+                text="Add Feed" />
+
+        <Button layoutX="180.0" layoutY="385.0"
+                mnemonicParsing="false"
+                onAction="#handleClear"
+                prefWidth="130.0"
+                text="Clear" />
+
+        <TableView fx:id="feedExpiryTableView"
+                   layoutX="30.0" layoutY="445.0"
+                   prefWidth="940.0"
+                   prefHeight="245.0">
+
+            <columns>
+                <TableColumn fx:id="feedIdColumn"
+                             prefWidth="90.0"
+                             text="Feed ID" />
+
+                <TableColumn fx:id="feedNameColumn"
+                             prefWidth="130.0"
+                             text="Feed Name" />
+
+                <TableColumn fx:id="feedTypeColumn"
+                             prefWidth="120.0"
+                             text="Feed Type" />
+
+                <TableColumn fx:id="quantityColumn"
+                             prefWidth="85.0"
+                             text="Quantity" />
+
+                <TableColumn fx:id="expiryDateColumn"
+                             prefWidth="120.0"
+                             text="Expiry Date" />
+
+                <TableColumn fx:id="expiryStatusColumn"
+                             prefWidth="130.0"
+                             text="Expiry Status" />
+
+                <TableColumn fx:id="remarksColumn"
+                             prefWidth="245.0"
+                             text="Remarks" />
+            </columns>
+
+        </TableView>
+
+    </children>
+</AnchorPane>

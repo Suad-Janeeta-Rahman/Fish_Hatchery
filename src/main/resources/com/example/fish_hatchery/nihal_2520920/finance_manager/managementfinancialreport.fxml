@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="799.0" prefWidth="953.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.nihal_2520920.finance_manager_nonuser.ManagementFinancialReportController">
+
+    <children>
+
+        <!-- ROW 1 -->
+        <Label layoutX="30.0" layoutY="29.0" text="Report ID" />
+
+        <TextField fx:id="reportIdTextField" layoutX="30.0" layoutY="54.0" prefHeight="35" prefWidth="110.0" promptText="Enter Report ID" />
+
+        <Label layoutX="365.0" layoutY="29.0" text="Report Type" />
+
+        <ComboBox fx:id="reportTypeComboBox" layoutX="365.0" layoutY="54.0" prefHeight="35" prefWidth="203.0" promptText="Select Report Type" />
+
+        <Label layoutX="365.0" layoutY="290.0" text="Reporting Period" />
+
+        <TextField fx:id="reportingPeriodTextField" layoutX="365.0" layoutY="315.0" prefHeight="35" prefWidth="203.0" promptText="Example: January 2026" />
+
+        <!-- ROW 2 -->
+        <Label layoutX="30.0" layoutY="97.0" text="Total Income" />
+
+        <TextField fx:id="totalIncomeTextField" layoutX="30.0" layoutY="122.0" prefHeight="35" prefWidth="110.0" promptText="Enter Total Income" />
+
+        <Label layoutX="365.0" layoutY="97.0" text="Total Expenses" />
+
+        <TextField fx:id="totalExpensesTextField" layoutX="365.0" layoutY="122.0" prefHeight="35" prefWidth="203.0" promptText="Enter Total Expenses" />
+
+        <Label layoutX="369.0" layoutY="358.0" text="Total Salary" />
+
+        <TextField fx:id="totalSalaryTextField" layoutX="365.0" layoutY="383.0" prefHeight="35" prefWidth="203.0" promptText="Enter Total Salary" />
+
+        <!-- ROW 3 -->
+        <Label layoutX="30.0" layoutY="193.0" text="Report Date" />
+
+        <DatePicker fx:id="reportDatePicker" layoutX="30.0" layoutY="218.0" prefHeight="35" prefWidth="212.0" promptText="Select Report Date" />
+
+        <Label layoutX="365.0" layoutY="176.0" text="Remarks" />
+
+        <TextArea fx:id="remarksTextArea" layoutX="365.0" layoutY="201.0" prefHeight="65" prefWidth="290.0" promptText="Enter additional remarks" wrapText="true" />
+
+        <!-- FORM BUTTONS -->
+        <Button layoutX="31.0" layoutY="306.0" onAction="#handleClear" prefHeight="35" prefWidth="100" text="Clear" />
+
+        <Button layoutX="26.0" layoutY="365.0" onAction="#handleAddReport" prefHeight="35" prefWidth="110" text="Add Report" />
+
+        <Separator layoutY="465" prefHeight="3.0" prefWidth="990.0" />
+
+        <TextField fx:id="searchTextField" layoutX="30.0" layoutY="539.0" prefHeight="35" prefWidth="144.0" promptText="Enter search keyword" />
+
+        <Button layoutX="255.0" layoutY="539.0" onAction="#handleReset" prefHeight="35" prefWidth="110" text="Reset" />
+
+        <Button layoutX="455.0" layoutY="539.0" onAction="#handleSearch" prefHeight="35" prefWidth="110" text="Search" />
+
+        <Separator layoutX="5.0" layoutY="605.0" prefHeight="3.0" prefWidth="990.0" />
+
+        <TableView fx:id="reportTableView" layoutX="15.0" layoutY="611.0" prefHeight="181.0" prefWidth="952.0" AnchorPane.bottomAnchor="7.0">
+
+            <columns>
+
+                <TableColumn fx:id="reportIdColumn" prefWidth="90" text="Report ID" />
+
+                <TableColumn fx:id="reportTypeColumn" prefWidth="100" text="Report Type" />
+
+                <TableColumn fx:id="reportingPeriodColumn" prefWidth="100" text="Period" />
+
+                <TableColumn fx:id="totalIncomeColumn" prefWidth="110" text="Total Income" />
+
+                <TableColumn fx:id="totalExpensesColumn" prefWidth="100" text="Expenses" />
+
+                <TableColumn fx:id="totalSalaryColumn" prefWidth="90" text="Salary" />
+
+                <TableColumn fx:id="reportDateColumn" prefWidth="110" text="Report Date" />
+
+                <TableColumn fx:id="netBalanceColumn" prefWidth="110" text="Net Balance" />
+
+                <TableColumn fx:id="remarksColumn" prefWidth="150" text="Remarks" />
+
+            </columns>
+
+            <placeholder>
+                <Label text="No financial reports available" />
+            </placeholder>
+
+        </TableView>
+
+    </children>
+
+</AnchorPane>

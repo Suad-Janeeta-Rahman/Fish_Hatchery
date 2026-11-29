@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="421.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.sayma_2531636.user.commercial_sales_manager.CommercialSalesManagerDashBoardController">
+   <children>
+      <Label fx:id="commercialSalesManagerDashboardLabel" layoutX="72.0" layoutY="24.0" text="COMMERCIAL SALES MANAGER DASHBOARD">
+         <font>
+            <Font name="Arial Bold" size="20.0" />
+         </font>
+      </Label>
+      <Button layoutX="72.0" layoutY="107.0" mnemonicParsing="false" onAction="#customerRegistrationButtonOA" text="Customer Registration">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="323.0" layoutY="107.0" mnemonicParsing="false" onAction="#availableFishStockCheckButtonOA" text="Available Fish Stock Check">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="72.0" layoutY="164.0" mnemonicParsing="false" onAction="#customerOrderRegistrationButonOA" text="Customer Order Registration ">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="323.0" layoutY="166.0" mnemonicParsing="false" onAction="#OrderAvailabilityVerificationButtonOA" text="Order Availability Verification">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="72.0" layoutY="225.0" mnemonicParsing="false" onAction="#fishOrderManagementButtonOA" text="Fish Order Management ">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="323.0" layoutY="225.0" mnemonicParsing="false" onAction="#orderStatusTrackingButtonOA" text="Order Status Tracking">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="72.0" layoutY="296.0" mnemonicParsing="false" onAction="#customerSalesRecordManagementButtonOA" text="Customer Sales Record Management">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="330.0" layoutY="296.0" mnemonicParsing="false" onAction="#salesReportGenerationButtonOA" text="Sales Report Generation">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

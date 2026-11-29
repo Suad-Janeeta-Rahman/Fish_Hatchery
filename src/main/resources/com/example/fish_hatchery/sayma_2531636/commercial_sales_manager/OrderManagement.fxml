@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="456.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fish_hatchery.sayma_2531636.user.commercial_sales_manager.OrderManagementController">
+   <children>
+      <Label fx:id="orderManagementLabel" layoutX="156.0" layoutY="14.0" text="ORDER MANAGEMENT">
+         <font>
+            <Font name="Arial Bold" size="24.0" />
+         </font>
+      </Label>
+      <Button layoutX="33.0" layoutY="59.0" mnemonicParsing="false" onAction="#viewOrderButtonOA" text="View Order" />
+      <TableView fx:id="tableViewId" layoutX="24.0" layoutY="100.0" prefHeight="113.0" prefWidth="558.0">
+        <columns>
+          <TableColumn fx:id="orderIdTableColumn" prefWidth="81.60003662109375" text="Order ID" />
+          <TableColumn fx:id="customerTableColumn" prefWidth="102.39996337890625" text="Customer" />
+            <TableColumn fx:id="productTableColumn" prefWidth="92.0" text="Product" />
+            <TableColumn fx:id="quantityTableColumn" prefWidth="111.99993896484375" text="Quantity" />
+            <TableColumn fx:id="orderDateTableColumn" prefWidth="81.60003662109375" text="Order Date" />
+            <TableColumn fx:id="statusTableColumn" prefWidth="90.39996337890625" text="Status" />
+        </columns>
+      </TableView>
+      <Label fx:id="editOrderForm" layoutX="33.0" layoutY="232.0" text="Edit Order Form">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Text layoutX="33.0" layoutY="283.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Order ID :" />
+      <TextField fx:id="orderIdTextField" layoutX="95.0" layoutY="266.0" />
+      <Text layoutX="33.0" layoutY="321.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Quantity :" />
+      <TextField fx:id="quantityTextField" layoutX="95.0" layoutY="304.0" />
+      <Text layoutX="33.0" layoutY="353.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Order Date :" />
+      <DatePicker fx:id="orderDateDatePicker" layoutX="102.0" layoutY="336.0" prefHeight="26.0" prefWidth="167.0" />
+      <Button layoutX="410.0" layoutY="336.0" mnemonicParsing="false" onAction="#updateOrderButtonOA" text="Update Order" />
+      <Button layoutX="509.0" layoutY="336.0" mnemonicParsing="false" onAction="#clearButtonOA" text="Clear" />
+      <Label fx:id="messageLabel" layoutX="410.0" layoutY="376.0" text="Message" />
+   </children>
+</AnchorPane>
